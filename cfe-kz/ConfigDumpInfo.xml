@@ -29,8 +29,8 @@
 		<Metadata name="Catalog.KFK_Консьюмеры.Form.ФормаСписка.Form" id="5ac788f5-76ae-468d-8a50-aa4d6665c212.0" configVersion="c11899c3413aafad94d767662c49994e8cf0db8d"/>
 		<Metadata name="Catalog.KFK_Консьюмеры.Form.ФормаЭлемента" id="3e1b359b-fd46-4cd4-a930-7e249f7fa23f" configVersion="86930d9b7c683b9f288dcaf053fa690de94fdecf"/>
 		<Metadata name="Catalog.KFK_Консьюмеры.Form.ФормаЭлемента.Form" id="3e1b359b-fd46-4cd4-a930-7e249f7fa23f.0" configVersion="ebf6c1a011ca8e5b8128e2a89a93753fe21f231e"/>
-		<Metadata name="Catalog.KFK_Консьюмеры.ManagerModule" id="940a2ca7-8f65-4033-983c-c2727c755431.3" configVersion="73bf6b6f74b60d7be69e1f7943b2e3ce203363d7"/>
-		<Metadata name="Catalog.KFK_Консьюмеры.ObjectModule" id="940a2ca7-8f65-4033-983c-c2727c755431.0" configVersion="85f35f485ab3d531f01104918b7b1a204ca9c6f8"/>
+		<Metadata name="Catalog.KFK_Консьюмеры.ManagerModule" id="940a2ca7-8f65-4033-983c-c2727c755431.3" configVersion="a406449c7cca6bd634a535baaae89ab4dd212ab1"/>
+		<Metadata name="Catalog.KFK_Консьюмеры.ObjectModule" id="940a2ca7-8f65-4033-983c-c2727c755431.0" configVersion="c0f317e2b8d987892c113bae8ef54ff6cdf42805"/>
 		<Metadata name="Catalog.KFK_ПравилаОбработкиДанных" id="fa9f2849-ba9c-474d-a013-767d3a78f842" configVersion="f3230b863f001cd687f1dd9968c11db1cce5f28b">
 			<Metadata name="Catalog.KFK_ПравилаОбработкиДанных.Attribute.Правило" id="ddfb393c-d544-4234-b255-e624b41e5689"/>
 		</Metadata>
@@ -103,72 +103,72 @@
 		</Metadata>
 		<Metadata name="Catalog.Пользователи.Form.ФормаЭлемента" id="ab112c53-07dc-4d07-9591-17b57cc34234" configVersion="6eb9b7affcf9bdd9b471c605e83dd2d6c02c579d"/>
 		<Metadata name="Catalog.Пользователи.Form.ФормаЭлемента.Form" id="ab112c53-07dc-4d07-9591-17b57cc34234.0" configVersion="bb55e496a85a7ff8bf33b7a632486ae0d64b950c"/>
-		<Metadata name="Catalog.Пользователи.ObjectModule" id="e0cc687b-9e5d-4707-b736-6589bc5e26d9.0" configVersion="377ebcfedb42001009826f761cb3c7e84e10b0cc"/>
+		<Metadata name="Catalog.Пользователи.ObjectModule" id="e0cc687b-9e5d-4707-b736-6589bc5e26d9.0" configVersion="d3310d4864236b4a2cafb3ad67e717ec38ed3bd4"/>
 		<Metadata name="Catalog.Склады" id="d2d1d9f3-0190-47c8-8a22-f517cadfe95b" configVersion="523981eeeaf0cdf78c6810fc248d00dc08f21f3a"/>
 		<Metadata name="Catalog.СтавкиНДС" id="daef5bd0-958e-4646-8584-69835b3b2830" configVersion="f94e7f32b61b56b659c46e4fc640feff8ba25c79"/>
 		<Metadata name="CommonForm.KFK_ФормаТопика" id="4715250d-d441-460f-9aa2-91f582ba34b6" configVersion="268a297466b4038564bbbb7a4661c8b7dce3c062"/>
 		<Metadata name="CommonForm.KFK_ФормаТопика.Form" id="4715250d-d441-460f-9aa2-91f582ba34b6.0" configVersion="e4410160820b70a5bcc62485fa118618c58530c3"/>
 		<Metadata name="CommonForm.ДлительнаяОперация" id="e01f1fdc-f82e-4d69-91a9-037ef5e9f6e9" configVersion="33d2e0dd0ed222cb24d2e3c0d42cecc6f302dfd8"/>
 		<Metadata name="CommonModule.KFK_АдаптерКонтрагентовКЗСервер" id="9251262c-ac69-4759-8e70-62cfc5195483" configVersion="bd2f9a05367a8e109d335a9a732fa8ef88b4c667"/>
-		<Metadata name="CommonModule.KFK_АдаптерКонтрагентовКЗСервер.Module" id="9251262c-ac69-4759-8e70-62cfc5195483.0" configVersion="41c850de87da0196d0115a519ed30cdc2a89c950"/>
+		<Metadata name="CommonModule.KFK_АдаптерКонтрагентовКЗСервер.Module" id="9251262c-ac69-4759-8e70-62cfc5195483.0" configVersion="eea715f4ce91093bdb6f24c3231355c112ed4029"/>
 		<Metadata name="CommonModule.KFK_АдаптерНоменклатурыСервер" id="d0bdf263-b163-466b-b100-16ab29fdff2b" configVersion="ba56d704d5c0f81a643e39b4b6ed1ffebe788dc7"/>
-		<Metadata name="CommonModule.KFK_АдаптерНоменклатурыСервер.Module" id="d0bdf263-b163-466b-b100-16ab29fdff2b.0" configVersion="7e9da3585a97154705e9bd993edc4049b843a3b0"/>
+		<Metadata name="CommonModule.KFK_АдаптерНоменклатурыСервер.Module" id="d0bdf263-b163-466b-b100-16ab29fdff2b.0" configVersion="518904b7e6abc179320b930232ce70114e0e0521"/>
 		<Metadata name="CommonModule.KFK_АдаптерПеремещенийСервер" id="5fc3de26-d527-4b83-9b7f-40062eb2d2bb" configVersion="dd5221c6b0fb6d9dedd041457e0fbdd0f8a62263"/>
-		<Metadata name="CommonModule.KFK_АдаптерПеремещенийСервер.Module" id="5fc3de26-d527-4b83-9b7f-40062eb2d2bb.0" configVersion="abcb033e8cda4ddb454e84fbf700cd46d0215c7c"/>
+		<Metadata name="CommonModule.KFK_АдаптерПеремещенийСервер.Module" id="5fc3de26-d527-4b83-9b7f-40062eb2d2bb.0" configVersion="79ac83acc3d8d8aee2f466c922f3f47e0d6c5beb"/>
 		<Metadata name="CommonModule.KFK_АдаптерПоступленийСервер" id="63d3cf5e-d52e-44f2-bf0a-36f9283abe93" configVersion="9695ac9bb2cb61ec4214b57b286af2b983c34d0c"/>
-		<Metadata name="CommonModule.KFK_АдаптерПоступленийСервер.Module" id="63d3cf5e-d52e-44f2-bf0a-36f9283abe93.0" configVersion="9944e51e04739fadbca5e86d9ff5c7526c4992da"/>
+		<Metadata name="CommonModule.KFK_АдаптерПоступленийСервер.Module" id="63d3cf5e-d52e-44f2-bf0a-36f9283abe93.0" configVersion="6a579fc6bd1b62b5ffd669594a3a8ee910e499b5"/>
 		<Metadata name="CommonModule.KFK_АдаптерРеализацийСервер" id="85aa62de-f365-4291-b9c7-4c66688b9769" configVersion="9f33146142422ebc475f625b029aa0a48c0af42e"/>
-		<Metadata name="CommonModule.KFK_АдаптерРеализацийСервер.Module" id="85aa62de-f365-4291-b9c7-4c66688b9769.0" configVersion="9de49a8fbbc72ac2f8543d89e36913dbbd24f8a1"/>
+		<Metadata name="CommonModule.KFK_АдаптерРеализацийСервер.Module" id="85aa62de-f365-4291-b9c7-4c66688b9769.0" configVersion="89321597c4271117c7fac5ef233967f51fd4b209"/>
 		<Metadata name="CommonModule.KFK_АдаптерСчетовСервер" id="6b727da1-ad94-40d8-910c-cc5087004b5b" configVersion="d5f11233ea98f5f571ab73548f6bd146cdf0c217"/>
-		<Metadata name="CommonModule.KFK_АдаптерСчетовСервер.Module" id="6b727da1-ad94-40d8-910c-cc5087004b5b.0" configVersion="1a4c1eaacc2df8da7b9c398e7f1beb5a48498f8a"/>
+		<Metadata name="CommonModule.KFK_АдаптерСчетовСервер.Module" id="6b727da1-ad94-40d8-910c-cc5087004b5b.0" configVersion="01276be86a8fbad0a3fb4735a8f485baa6a5e052"/>
 		<Metadata name="CommonModule.KFK_АдминистрированиеОбменаСервер" id="5545e536-903c-4bd9-a7ea-c4d4b95c661f" configVersion="45dd367bb74c8bfd6712e9ae11c673c9b8781510"/>
-		<Metadata name="CommonModule.KFK_АдминистрированиеОбменаСервер.Module" id="5545e536-903c-4bd9-a7ea-c4d4b95c661f.0" configVersion="a146a5d746ca90554c19ae31e7f0484ede068a2a"/>
+		<Metadata name="CommonModule.KFK_АдминистрированиеОбменаСервер.Module" id="5545e536-903c-4bd9-a7ea-c4d4b95c661f.0" configVersion="ae5f648d1d93bce846242b388e2151663104a9e5"/>
 		<Metadata name="CommonModule.KFK_ВходящиеСообщенияСервер" id="7a5419a3-a8ee-4a25-b94e-9f69c133668d" configVersion="bb1fb2aaf7e822787f405bba20ac9d6903f8e1fa"/>
-		<Metadata name="CommonModule.KFK_ВходящиеСообщенияСервер.Module" id="7a5419a3-a8ee-4a25-b94e-9f69c133668d.0" configVersion="2563e9b8ada528995802063a6776604c8b1ecfc5"/>
+		<Metadata name="CommonModule.KFK_ВходящиеСообщенияСервер.Module" id="7a5419a3-a8ee-4a25-b94e-9f69c133668d.0" configVersion="a65dc54f14baf077f97f9eade147894c08502fe8"/>
 		<Metadata name="CommonModule.KFK_ЖурналЭтаповСервер" id="d9fae539-c376-4559-aa01-6d3fe808000c" configVersion="06ee870f50f5b6037395bf86b62493bc44fa55f2"/>
-		<Metadata name="CommonModule.KFK_ЖурналЭтаповСервер.Module" id="d9fae539-c376-4559-aa01-6d3fe808000c.0" configVersion="bad603e8f5b65e6d5e523fb75773a0987bdd8f95"/>
+		<Metadata name="CommonModule.KFK_ЖурналЭтаповСервер.Module" id="d9fae539-c376-4559-aa01-6d3fe808000c.0" configVersion="54b818ae265a1288edc4122aec477293444cc15f"/>
 		<Metadata name="CommonModule.KFK_ИдентичностьКонтрагентаСервер" id="00b5289c-5cb9-4715-bd87-03c8b6d7abdf" configVersion="7374be26a4a45eef828e36072a8e73b9f4cbfb72"/>
-		<Metadata name="CommonModule.KFK_ИдентичностьКонтрагентаСервер.Module" id="00b5289c-5cb9-4715-bd87-03c8b6d7abdf.0" configVersion="eba9c49ab7053e261806efc4ca965db5bdf94f2a"/>
+		<Metadata name="CommonModule.KFK_ИдентичностьКонтрагентаСервер.Module" id="00b5289c-5cb9-4715-bd87-03c8b6d7abdf.0" configVersion="b2fb2bf66e961762b8cbd41bed8f2972e4d4daed"/>
 		<Metadata name="CommonModule.KFK_Интеграция" id="437d70fe-c248-4a6e-b82f-5288d86b1180" configVersion="4e93b61c343e4e436e5040c168c52863f396b283"/>
-		<Metadata name="CommonModule.KFK_Интеграция.Module" id="437d70fe-c248-4a6e-b82f-5288d86b1180.0" configVersion="9034d28ec4620c5608167f5de09f6ea0f1a58067"/>
+		<Metadata name="CommonModule.KFK_Интеграция.Module" id="437d70fe-c248-4a6e-b82f-5288d86b1180.0" configVersion="c67ab67f903f84528c28b8e7b5877a4eeea56ba3"/>
 		<Metadata name="CommonModule.KFK_ИнтеграцияВызовСервера" id="6c8b8692-5b8d-4cf9-ae22-8ea28e71b94f" configVersion="dfb985bfc254610253ba297293a85e835ffa6edd"/>
-		<Metadata name="CommonModule.KFK_ИнтеграцияВызовСервера.Module" id="6c8b8692-5b8d-4cf9-ae22-8ea28e71b94f.0" configVersion="5a9cea8d568ccf69cc94942a75765fdcc25bf9ee"/>
+		<Metadata name="CommonModule.KFK_ИнтеграцияВызовСервера.Module" id="6c8b8692-5b8d-4cf9-ae22-8ea28e71b94f.0" configVersion="828ba1f08e9f8b159ddb7a13ab7f09673e5a09af"/>
 		<Metadata name="CommonModule.KFK_ИнтеграцияКлиент" id="6e11ae95-4356-4a01-8a7c-deadcfbc596c" configVersion="e28b790c23cff3452d07d0884101e6cf0b4f23ce"/>
-		<Metadata name="CommonModule.KFK_ИнтеграцияКлиент.Module" id="6e11ae95-4356-4a01-8a7c-deadcfbc596c.0" configVersion="998d34cce63bf155dd1095b29b456847b8bb75c2"/>
+		<Metadata name="CommonModule.KFK_ИнтеграцияКлиент.Module" id="6e11ae95-4356-4a01-8a7c-deadcfbc596c.0" configVersion="804e33d3338736aac6b378d6bcb0781fe97a67f8"/>
 		<Metadata name="CommonModule.KFK_ИнтеграцияПовтИсп" id="2cea3df6-7b10-43dd-81f4-8e7f5289b8fc" configVersion="97c2ec469aac5b4477bbbe5e0b63e6e739cb03a6"/>
-		<Metadata name="CommonModule.KFK_ИнтеграцияПовтИсп.Module" id="2cea3df6-7b10-43dd-81f4-8e7f5289b8fc.0" configVersion="690ae9db1ab3b0d94bbe55e64a9b891909e9eb53"/>
+		<Metadata name="CommonModule.KFK_ИнтеграцияПовтИсп.Module" id="2cea3df6-7b10-43dd-81f4-8e7f5289b8fc.0" configVersion="4d4422a7b83724b1b336ff8582ddfda939bb8a20"/>
 		<Metadata name="CommonModule.KFK_ИсходящиеСнимкиСервер" id="5e2acfea-292d-4ecc-bf20-0b83a532539d" configVersion="e79b4594f5fdbe16b46f6f563cb847ba30414c14"/>
-		<Metadata name="CommonModule.KFK_ИсходящиеСнимкиСервер.Module" id="5e2acfea-292d-4ecc-bf20-0b83a532539d.0" configVersion="146a4391d5ed6371f23cb7765f3297e4ea746a14"/>
+		<Metadata name="CommonModule.KFK_ИсходящиеСнимкиСервер.Module" id="5e2acfea-292d-4ecc-bf20-0b83a532539d.0" configVersion="46bf629e34588d39a3df4958bdb19e01bfe5de40"/>
 		<Metadata name="CommonModule.KFK_ИсходящиеСтатусыСервер" id="268970ae-6ae3-493a-814c-c8030dd5d0aa" configVersion="1dc8871f9d61619c1b03f8fd1681cb9f328c2928"/>
-		<Metadata name="CommonModule.KFK_ИсходящиеСтатусыСервер.Module" id="268970ae-6ae3-493a-814c-c8030dd5d0aa.0" configVersion="e9e1c3f9a18d05181f32121d295da43bc25d8a43"/>
+		<Metadata name="CommonModule.KFK_ИсходящиеСтатусыСервер.Module" id="268970ae-6ae3-493a-814c-c8030dd5d0aa.0" configVersion="a4668095bfef3e1262abe6388940f1daed088b85"/>
 		<Metadata name="CommonModule.KFK_КонвертВходящийСервер" id="b3645c42-fd12-49fb-82e2-29419c06c8fb" configVersion="5ba3868b33e76cf0b45dc4929294822fd2c0f51c"/>
-		<Metadata name="CommonModule.KFK_КонвертВходящийСервер.Module" id="b3645c42-fd12-49fb-82e2-29419c06c8fb.0" configVersion="877e15e6bd4e9a638936840154dd30b242fea2ae"/>
+		<Metadata name="CommonModule.KFK_КонвертВходящийСервер.Module" id="b3645c42-fd12-49fb-82e2-29419c06c8fb.0" configVersion="fae02b19d7ac9b5967ba6be05d0d208955377d44"/>
 		<Metadata name="CommonModule.KFK_КонсьюмерЖизненныйЦиклСервер" id="9798b37c-0413-4f6b-a91c-d2307d3f1f0a" configVersion="272e229def8d3e0fc751e0f2f006984c07b99a3b"/>
-		<Metadata name="CommonModule.KFK_КонсьюмерЖизненныйЦиклСервер.Module" id="9798b37c-0413-4f6b-a91c-d2307d3f1f0a.0" configVersion="6c276338a0e7cfb66274c390fa2f109409de3f75"/>
+		<Metadata name="CommonModule.KFK_КонсьюмерЖизненныйЦиклСервер.Module" id="9798b37c-0413-4f6b-a91c-d2307d3f1f0a.0" configVersion="8addb636190264a4a4e3c309176ff2231cf9a275"/>
 		<Metadata name="CommonModule.KFK_МаршрутизацияОрганизацийСервер" id="c7125826-7e82-4355-87cf-3270e4115fb4" configVersion="cb555aff91b7e34b7054ded386c94af28bee4a8c"/>
-		<Metadata name="CommonModule.KFK_МаршрутизацияОрганизацийСервер.Module" id="c7125826-7e82-4355-87cf-3270e4115fb4.0" configVersion="68934b5408ca959e612f18c46e554b8e72c5da33"/>
+		<Metadata name="CommonModule.KFK_МаршрутизацияОрганизацийСервер.Module" id="c7125826-7e82-4355-87cf-3270e4115fb4.0" configVersion="5240d23abb07e046e0f27e4264814a35158ba61a"/>
 		<Metadata name="CommonModule.KFK_НастройкиКонтуровСервер" id="7f3142ec-7e95-4e05-b6b4-cd8a7eb76124" configVersion="c4e620b1d9af2248dbba700787ac1ef78cc28fcd"/>
-		<Metadata name="CommonModule.KFK_НастройкиКонтуровСервер.Module" id="7f3142ec-7e95-4e05-b6b4-cd8a7eb76124.0" configVersion="c8ce3be03b0d30b27f0011020e3f1e11e81c1408"/>
+		<Metadata name="CommonModule.KFK_НастройкиКонтуровСервер.Module" id="7f3142ec-7e95-4e05-b6b4-cd8a7eb76124.0" configVersion="53c213297ccfdc53939d86b6022b732f010f6dba"/>
 		<Metadata name="CommonModule.KFK_ОбщегоНазначения" id="b5246b2b-645d-4862-8337-d09f168f3de1" configVersion="ec7cb9fa62c1813fa8c6445549b1966cc89a64e3"/>
-		<Metadata name="CommonModule.KFK_ОбщегоНазначения.Module" id="b5246b2b-645d-4862-8337-d09f168f3de1.0" configVersion="d4aeb27c46b801e39fbdda908c9b6b324debd939"/>
+		<Metadata name="CommonModule.KFK_ОбщегоНазначения.Module" id="b5246b2b-645d-4862-8337-d09f168f3de1.0" configVersion="31f34fb33dac5b8e9f29eaa71313e2c371068934"/>
 		<Metadata name="CommonModule.KFK_ОбщегоНазначенияКлиентСервер" id="62029844-f807-41fb-ab16-ec7bb52a5c3d" configVersion="0098b02daa1f59894e13116a8b72eed4233219cf"/>
-		<Metadata name="CommonModule.KFK_ОбщегоНазначенияКлиентСервер.Module" id="62029844-f807-41fb-ab16-ec7bb52a5c3d.0" configVersion="e86ae633b25fcd028f1ee78aefcec00907746f64"/>
+		<Metadata name="CommonModule.KFK_ОбщегоНазначенияКлиентСервер.Module" id="62029844-f807-41fb-ab16-ec7bb52a5c3d.0" configVersion="1785194b46ad81adc5f1ef74624fbf4ba1051f14"/>
 		<Metadata name="CommonModule.KFK_ОчередьРазделовСервер" id="124f9338-a27c-4ee6-8747-ff217459bd3a" configVersion="d742a782c5a6f916a739a9370bd1021ffb4e53d1"/>
-		<Metadata name="CommonModule.KFK_ОчередьРазделовСервер.Module" id="124f9338-a27c-4ee6-8747-ff217459bd3a.0" configVersion="dfaf5ace4a8d1b49cd9170def7775b575a3c55e1"/>
+		<Metadata name="CommonModule.KFK_ОчередьРазделовСервер.Module" id="124f9338-a27c-4ee6-8747-ff217459bd3a.0" configVersion="9461bd49ee9be168169dcb9e2236cc957c307059"/>
 		<Metadata name="CommonModule.KFK_ПроцессыОбменаСервер" id="44c78292-f241-47e9-bb57-3f67d1e4d169" configVersion="09d7fe8f6d9776f88180b7e3657d4103ea3b814c"/>
-		<Metadata name="CommonModule.KFK_ПроцессыОбменаСервер.Module" id="44c78292-f241-47e9-bb57-3f67d1e4d169.0" configVersion="7aa14c0847cbb2f9501d13dc553d757da6618366"/>
+		<Metadata name="CommonModule.KFK_ПроцессыОбменаСервер.Module" id="44c78292-f241-47e9-bb57-3f67d1e4d169.0" configVersion="376b23392e6aca6712cda2cb7176859b6e8946e6"/>
 		<Metadata name="CommonModule.KFK_РедакторФорм" id="fb58515f-cff5-447c-90f9-a93715a94b9b" configVersion="e879b889d8667617fb78dbe93a10c67e299675ca"/>
-		<Metadata name="CommonModule.KFK_РедакторФорм.Module" id="fb58515f-cff5-447c-90f9-a93715a94b9b.0" configVersion="fa22a593959b5e007144b344b2ddd054b054a653"/>
+		<Metadata name="CommonModule.KFK_РедакторФорм.Module" id="fb58515f-cff5-447c-90f9-a93715a94b9b.0" configVersion="2e83c3ffc6441b95fb5f15caf970e69ec0aa0349"/>
 		<Metadata name="CommonModule.KFK_СекретыОкруженияСервер" id="c97833c7-d67f-4121-9758-372c7b16cfeb" configVersion="08aee69bf6d1f0e1b49852b4be936665533ee21d"/>
-		<Metadata name="CommonModule.KFK_СекретыОкруженияСервер.Module" id="c97833c7-d67f-4121-9758-372c7b16cfeb.0" configVersion="03f0ce3f083f56fa91e16e29092ae3f04792dc81"/>
+		<Metadata name="CommonModule.KFK_СекретыОкруженияСервер.Module" id="c97833c7-d67f-4121-9758-372c7b16cfeb.0" configVersion="3b48bd3b9d58e33f0165d73720ace3d1ef1f7914"/>
 		<Metadata name="CommonModule.KFK_СлужебныеЖурналыСервер" id="12e0244d-85d1-4bba-be1f-2c4407e07beb" configVersion="82e70136a950d3a471c51e33c34bf416c7482589"/>
-		<Metadata name="CommonModule.KFK_СлужебныеЖурналыСервер.Module" id="12e0244d-85d1-4bba-be1f-2c4407e07beb.0" configVersion="45fc7039e8cb97d36ef238531a2f90a33bab2c45"/>
+		<Metadata name="CommonModule.KFK_СлужебныеЖурналыСервер.Module" id="12e0244d-85d1-4bba-be1f-2c4407e07beb.0" configVersion="6a31fda400e256fedeed323e1b9d58821bb4b476"/>
 		<Metadata name="CommonModule.KFK_СнимокКонтрагентаСервер" id="792fc3d9-1546-4398-b8e2-be5bf326daf2" configVersion="314b8f03928e59b7d507c25f95876f37f6025165"/>
-		<Metadata name="CommonModule.KFK_СнимокКонтрагентаСервер.Module" id="792fc3d9-1546-4398-b8e2-be5bf326daf2.0" configVersion="5e858c6aa91d684294e565be080c418928f5b4de"/>
+		<Metadata name="CommonModule.KFK_СнимокКонтрагентаСервер.Module" id="792fc3d9-1546-4398-b8e2-be5bf326daf2.0" configVersion="42517484062a76dfceddf7612cf19245d6219708"/>
 		<Metadata name="CommonModule.KFK_ФормыВнешнихИдентификаторовСервер" id="97a0f497-aba5-4abf-a7b8-f900f6d5856e" configVersion="1815177db05033f576ca4d35db0ec2160b130520"/>
-		<Metadata name="CommonModule.KFK_ФормыВнешнихИдентификаторовСервер.Module" id="97a0f497-aba5-4abf-a7b8-f900f6d5856e.0" configVersion="ae50514321b4071debabe8e51bc3d198b65f5afb"/>
+		<Metadata name="CommonModule.KFK_ФормыВнешнихИдентификаторовСервер.Module" id="97a0f497-aba5-4abf-a7b8-f900f6d5856e.0" configVersion="fa7853872a6f670f3a5bac2b864613d3e484c454"/>
 		<Metadata name="CommonModule.ДатыЗапретаИзмененияБК" id="f95ed735-d634-4468-85a6-8970cb29fbd7" configVersion="795ffc33032205ed2eaf7fa9c301084991448c17"/>
-		<Metadata name="CommonModule.ДатыЗапретаИзмененияБК.Module" id="f95ed735-d634-4468-85a6-8970cb29fbd7.0" configVersion="dfd11555dca591dd799394fc20973a22e1b521ab"/>
+		<Metadata name="CommonModule.ДатыЗапретаИзмененияБК.Module" id="f95ed735-d634-4468-85a6-8970cb29fbd7.0" configVersion="dfbdfed69a796dd0001b8b1192bda0dbeebbab09"/>
 		<Metadata name="CommonPicture.KFK_ApacheKafka" id="0980403f-9258-4d2e-a834-766b7847efe4" configVersion="eeb8c5552e35df6e80721fe207a01a009c387f29"/>
 		<Metadata name="CommonPicture.KFK_ApacheKafka.Picture" id="0980403f-9258-4d2e-a834-766b7847efe4.0" configVersion="caf3f61a0d0649ceeb00cd2e9a749c5c0e608b79"/>
 		<Metadata name="CommonPicture.KFK_Email32x32" id="4d071a8c-8bae-4913-b924-84f666cb1998" configVersion="7a1a4ee8d88f50640f775b8a485e95a90d055ad8"/>
@@ -195,7 +195,7 @@
 		<Metadata name="CommonTemplate.KFK_Компонента.Template" id="4064b754-ea6b-4d29-a59c-4db41b4690ad.0" configVersion="8b82c48e0036524161011da4bd2b6b108888060f"/>
 		<Metadata name="CommonTemplate.KFK_ОбщиеГлобальныеПараметры" id="b54adcdc-fbc6-4906-a2eb-d1f654502726" configVersion="bea58e426d0eb2dd4290c1b0c4970706a4011d87"/>
 		<Metadata name="CommonTemplate.KFK_ОбщиеГлобальныеПараметры.Template" id="b54adcdc-fbc6-4906-a2eb-d1f654502726.0" configVersion="f42555a3fb5aa23eedea09fa613675525c9d9abc"/>
-		<Metadata name="Configuration.ИнтеграцияApacheKafka" id="93625949-cb84-4113-8e2b-baa55bea3124" configVersion="6fc1f8643c26e6ec34251434254615f34aadde20"/>
+		<Metadata name="Configuration.ИнтеграцияApacheKafka" id="93625949-cb84-4113-8e2b-baa55bea3124" configVersion="b8069d73d715f67440287a3795673b4de797e864"/>
 		<Metadata name="Configuration.ИнтеграцияApacheKafka.CommandInterface" id="880b1e29-2817-4f9f-99cc-714ad461e0fb.a" configVersion="eebb55dc44da7cce151b0922c467b5137fca8088"/>
 		<Metadata name="Configuration.ИнтеграцияApacheKafka.HomePageWorkArea" id="880b1e29-2817-4f9f-99cc-714ad461e0fb.8" configVersion="921ab7aa93a943891538c47890ea3718cd7ac037"/>
 		<Metadata name="Configuration.ИнтеграцияApacheKafka.MainSectionPicture" id="880b1e29-2817-4f9f-99cc-714ad461e0fb.c" configVersion="b113261a6b8a7641ecf1e2395925f1b5da9f756e"/>
@@ -221,7 +221,7 @@
 		<Metadata name="DataProcessor.KFK_КонсольЗаданий.Form.Форма" id="9d8e2bfe-5582-4c9e-baa1-1fe3d4ac0464" configVersion="30ec048d38db2b1e385d8b553ef6435d492a1366"/>
 		<Metadata name="DataProcessor.KFK_КонсольЗаданий.Form.Форма.Form" id="9d8e2bfe-5582-4c9e-baa1-1fe3d4ac0464.0" configVersion="0a903dbec40fc166f5941d49c149b5d6832fd8d0"/>
 		<Metadata name="DataProcessor.KFK_КонсольЗаданий.Help" id="1fd26f85-4efb-4f9d-8059-6d46555c0f83.1" configVersion="8c7bdd45ed9765fe4f795078c2eaa53106995f86"/>
-		<Metadata name="DataProcessor.KFK_КонсольЗаданий.ObjectModule" id="1fd26f85-4efb-4f9d-8059-6d46555c0f83.0" configVersion="ba696f2d40f8559735dfaf7b27f8d7562bba96d6"/>
+		<Metadata name="DataProcessor.KFK_КонсольЗаданий.ObjectModule" id="1fd26f85-4efb-4f9d-8059-6d46555c0f83.0" configVersion="cc960b2a6b49445384d01efa2ea22fa6d69db9ac"/>
 		<Metadata name="DataProcessor.KFK_Консьюмер" id="27dd5aea-3df0-44e3-a6d5-4bb477cfc7af" configVersion="aaeec8d2d170e1e09626d49e23ebd406f8a9733f">
 			<Metadata name="DataProcessor.KFK_Консьюмер.TabularSection.ПрочитанныеСообщения.Attribute.ВременнаяМетка" id="0b8cb299-07e6-464e-8c2f-9af1ac24006f"/>
 			<Metadata name="DataProcessor.KFK_Консьюмер.TabularSection.ПрочитанныеСообщения.Attribute.Ключ" id="3192c48d-2c8e-4e53-a558-7101a2b4d595"/>
@@ -288,7 +288,7 @@
 			<Metadata name="Enum.KFK_ВидыОбъектовОбмена.EnumValue.ПоступлениеТоваровУслуг" id="95df42cf-96f8-46cd-a6d8-619fca59092e"/>
 			<Metadata name="Enum.KFK_ВидыОбъектовОбмена.EnumValue.ПеремещениеТоваров" id="c348f312-24ef-4878-9f27-0c0d541bcccf"/>
 		</Metadata>
-		<Metadata name="Enum.KFK_ВидыОбъектовОбмена.ManagerModule" id="ef916e1e-47cb-438d-b98c-b318183efa98.0" configVersion="98806f5bed17852956eed05b66816b630838c7be"/>
+		<Metadata name="Enum.KFK_ВидыОбъектовОбмена.ManagerModule" id="ef916e1e-47cb-438d-b98c-b318183efa98.0" configVersion="927ac1490e05310f9195cc7d355bfbdfe4d483f6"/>
 		<Metadata name="Enum.KFK_ДействияНадСообщениямиТопиков" id="4820c9e2-7c39-47b7-85c1-b19331d9e865" configVersion="251384f719727c7c71e795052d0d784eb842dbf9">
 			<Metadata name="Enum.KFK_ДействияНадСообщениямиТопиков.EnumValue.ПослеОбработкиСообщения" id="2363755c-e694-41d6-a958-1a95f9966f41"/>
 			<Metadata name="Enum.KFK_ДействияНадСообщениямиТопиков.EnumValue.ПослеОбработкиСообщений" id="3225490a-f01c-4950-b2f9-e24f76c3d597"/>
@@ -307,7 +307,7 @@
 			<Metadata name="Enum.KFK_КодыКонтуров.EnumValue.KZ" id="6d94cf70-588a-43db-a457-4b4fe4738ab8"/>
 			<Metadata name="Enum.KFK_КодыКонтуров.EnumValue.RF" id="f49a9ef8-460b-47f3-8c5a-e3d4238d0ce6"/>
 		</Metadata>
-		<Metadata name="Enum.KFK_КодыКонтуров.ManagerModule" id="018b8c80-ee69-4439-abb0-8f0903d2f503.0" configVersion="12d1b10df84de57257a49d525a70b4264467c630"/>
+		<Metadata name="Enum.KFK_КодыКонтуров.ManagerModule" id="018b8c80-ee69-4439-abb0-8f0903d2f503.0" configVersion="d5698b6b59f859dc48772588ec8967bc98812e69"/>
 		<Metadata name="Enum.KFK_РезультатыВыполненияРегламентныхЗаданий" id="6a97d282-67e6-4b9d-9b73-1bf30cf222c4" configVersion="a546abd5843a32acb2e87e7a083833144f51825c">
 			<Metadata name="Enum.KFK_РезультатыВыполненияРегламентныхЗаданий.EnumValue.ВыполненоСОшибками" id="465b3980-c134-4cf2-80a8-62f4cb3734bf"/>
 			<Metadata name="Enum.KFK_РезультатыВыполненияРегламентныхЗаданий.EnumValue.Выполняется" id="505401c4-fd4e-4cb3-89c2-a5f7ab03a2d4"/>
@@ -321,7 +321,7 @@
 			<Metadata name="Enum.KFK_СостоянияВходящего.EnumValue.ready" id="e53f3469-a67a-47ee-8683-337abc34554f"/>
 			<Metadata name="Enum.KFK_СостоянияВходящего.EnumValue.leased" id="fe4b3d95-8c4f-4f3e-8b9e-c0f88e67ee6b"/>
 		</Metadata>
-		<Metadata name="Enum.KFK_СостоянияВходящего.ManagerModule" id="59916a01-c3d3-41ba-84b5-9c9497e4df45.0" configVersion="3fc3fc1462d1b93abe8f2505e133a5e10f8f372e"/>
+		<Metadata name="Enum.KFK_СостоянияВходящего.ManagerModule" id="59916a01-c3d3-41ba-84b5-9c9497e4df45.0" configVersion="94c3897fa7e7a5eef01afd985be912efc3f6a56b"/>
 		<Metadata name="Enum.KFK_СостоянияДоставки" id="0286e776-0c13-42b9-af89-e388c1f33c02" configVersion="391f7289c93ca1756b4d2e5c4072f31306d2d7ba">
 			<Metadata name="Enum.KFK_СостоянияДоставки.EnumValue.sent" id="04bb29bd-8073-4b13-b916-3ccb4cb6c2a4"/>
 			<Metadata name="Enum.KFK_СостоянияДоставки.EnumValue.pending" id="095b842e-356c-47d1-9c9d-12b9f1e3f113"/>
@@ -336,7 +336,7 @@
 			<Metadata name="Enum.KFK_СостоянияИсходящегоСнимка.EnumValue.completed" id="83a85694-524b-4d29-b8b3-2e94837bfd48"/>
 			<Metadata name="Enum.KFK_СостоянияИсходящегоСнимка.EnumValue.sent" id="f57e8f11-cfd3-4a1c-b736-d693caa02c0f"/>
 		</Metadata>
-		<Metadata name="Enum.KFK_СостоянияИсходящегоСнимка.ManagerModule" id="b76164b0-e2e1-4aed-8bc2-d01263e0f639.0" configVersion="c430a7ff3e63dae6108e3a535edf6a51bb32a28e"/>
+		<Metadata name="Enum.KFK_СостоянияИсходящегоСнимка.ManagerModule" id="b76164b0-e2e1-4aed-8bc2-d01263e0f639.0" configVersion="15633c00b1f367479085a9dbe0a8dd6c2add9cd9"/>
 		<Metadata name="Enum.KFK_СостоянияПроцесса" id="9de1e1b8-0d30-4422-a9d3-790cf7a6707f" configVersion="9ac9f87ab5c8038d650785cb34d53616966d3cc8">
 			<Metadata name="Enum.KFK_СостоянияПроцесса.EnumValue.completed" id="19f7e393-bd21-4a2f-bf88-9b9be1ca079b"/>
 			<Metadata name="Enum.KFK_СостоянияПроцесса.EnumValue.started_sent" id="420df333-04ea-4b3c-940f-3d88e7d03814"/>
@@ -397,7 +397,7 @@
 			<Metadata name="InformationRegister.KFK_ВходящиеСообщения.Resource.КодКонтура" id="b882b501-c04a-4717-8335-8461fe9cd7e6"/>
 			<Metadata name="InformationRegister.KFK_ВходящиеСообщения.Dimension.Раздел" id="d7b36612-419b-476f-9f21-f5cbf8cef54d"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_ВходящиеСообщения.RecordSetModule" id="077bd264-5d28-4b23-a35b-824e0d8bff68.1" configVersion="8194eb72675893d6f41f793667b692c375c3a01b"/>
+		<Metadata name="InformationRegister.KFK_ВходящиеСообщения.RecordSetModule" id="077bd264-5d28-4b23-a35b-824e0d8bff68.1" configVersion="198037ad3c5fbc8574548f2ae07c3666a49d68c3"/>
 		<Metadata name="InformationRegister.KFK_ЖурналЭтапов" id="e38da1a8-33dc-4c0c-a86e-e7613677df4e" configVersion="d76cb8b78d5e430713caaf6df9b57ca95c969693">
 			<Metadata name="InformationRegister.KFK_ЖурналЭтапов.Resource.Топик" id="13fa0db6-5e81-4b09-bcc5-2e8db27bfb25"/>
 			<Metadata name="InformationRegister.KFK_ЖурналЭтапов.Resource.Категория" id="2b88e205-670d-4352-8ec2-b6f099bb3bfd"/>
@@ -419,7 +419,7 @@
 			<Metadata name="InformationRegister.KFK_ЗаданияКОбработкеОчереди.Resource.Статус" id="7d7fb974-162e-4bd0-872a-8597a62342d0"/>
 			<Metadata name="InformationRegister.KFK_ЗаданияКОбработкеОчереди.Dimension.ИдентификаторОперации" id="eb4148ff-4079-4706-8a02-a8909d63c7ae"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_ЗаданияКОбработкеОчереди.ManagerModule" id="41ae3682-e43d-4cf2-b3de-594e73e91657.2" configVersion="86500c66d343a96599e11f5e04df714f6e435aa3"/>
+		<Metadata name="InformationRegister.KFK_ЗаданияКОбработкеОчереди.ManagerModule" id="41ae3682-e43d-4cf2-b3de-594e73e91657.2" configVersion="4de86f19a5b16b5aa52afad6d46d9f7073583bd5"/>
 		<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди" id="3d81f406-db71-404d-b9fe-3419c3162b51" configVersion="191a0b1124eae471264f72e7bf53ca1cee7adb68">
 			<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.Resource.ДатаОкончания" id="1ff08df8-7d9b-4fc9-baa4-a17b0b4786e1"/>
 			<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.Attribute.ИнформацияОбОшибке" id="347dbb6f-9a9a-4491-a5fa-ad364eb4ca04"/>
@@ -433,7 +433,7 @@
 		<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.Form.ФормаЗаписи.Form" id="0c3f0376-8d50-43ea-b978-cf1fb2c6a909.0" configVersion="976942648e0e7b27bfdf1bb123a9f223f6dd03b8"/>
 		<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.Form.ФормаСписка" id="a9380c64-24fc-4fff-bbe3-cb350093672d" configVersion="89ad7c459b0f398081aece48aee5b09223c4ea33"/>
 		<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.Form.ФормаСписка.Form" id="a9380c64-24fc-4fff-bbe3-cb350093672d.0" configVersion="c3b9a7dfa9c2ff9ec5ee2b3200cd8a028aadf703"/>
-		<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.ManagerModule" id="3d81f406-db71-404d-b9fe-3419c3162b51.2" configVersion="f5db70567fd77cb3a3c17c8a194b3fde2d0ff83e"/>
+		<Metadata name="InformationRegister.KFK_ИсторияВыполненияЗаданийОбработкиОчереди.ManagerModule" id="3d81f406-db71-404d-b9fe-3419c3162b51.2" configVersion="35f5ab10ebbb4f53022af01d605fbe2e2b36145e"/>
 		<Metadata name="InformationRegister.KFK_ИсходящиеСнимки" id="8fda22d7-5517-429a-b43f-6ecf3f348e95" configVersion="b14ee23da0b06a1f30963d58ef7f250d1adaf4e1">
 			<Metadata name="InformationRegister.KFK_ИсходящиеСнимки.Resource.ВладелецОбработки" id="16ab8e5a-82dd-45b5-9d36-e20b44417bb4"/>
 			<Metadata name="InformationRegister.KFK_ИсходящиеСнимки.Resource.НеРаньше" id="26852003-ac37-44ef-b777-5292de204a7c"/>
@@ -451,7 +451,7 @@
 			<Metadata name="InformationRegister.KFK_ИсходящиеСнимки.Resource.ИсходнаяЗапись" id="e219da75-e46e-4fd2-aab8-80fb73fe614a"/>
 			<Metadata name="InformationRegister.KFK_ИсходящиеСнимки.Resource.Состояние" id="e366f581-f7af-4a8a-9255-8ab6dd936abb"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_ИсходящиеСнимки.RecordSetModule" id="8fda22d7-5517-429a-b43f-6ecf3f348e95.1" configVersion="fd8fec55303d21051eead27a95f4eea1e5559616"/>
+		<Metadata name="InformationRegister.KFK_ИсходящиеСнимки.RecordSetModule" id="8fda22d7-5517-429a-b43f-6ecf3f348e95.1" configVersion="4a288a5de0f50d3ab89ea0d9fcc5372f4d523aae"/>
 		<Metadata name="InformationRegister.KFK_ИсходящиеСтатусы" id="781de9bf-7f36-4f49-a518-580359b7fadb" configVersion="7d97bf3d08ebe4c619ae39e63529ea5bd2aa2796">
 			<Metadata name="InformationRegister.KFK_ИсходящиеСтатусы.Resource.ИдентификаторСтатуса" id="1f9cb095-2548-419d-90d2-02993b1029b4"/>
 			<Metadata name="InformationRegister.KFK_ИсходящиеСтатусы.Dimension.ИдентификаторСообщения" id="249333f9-98c6-483f-8d72-bdeb4a204fc3"/>
@@ -476,7 +476,7 @@
 			<Metadata name="InformationRegister.KFK_МаршрутизацияОрганизаций.Dimension.КодОрганизации" id="4a9c5f84-2624-4e2e-acb6-4e63ebe1a5dd"/>
 			<Metadata name="InformationRegister.KFK_МаршрутизацияОрганизаций.Resource.КодКонтура" id="7f90d58f-96c5-4b7f-a83f-2c094fb368bd"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_МаршрутизацияОрганизаций.RecordSetModule" id="d5c37c7a-eff3-4402-ac73-b618a725e4ca.1" configVersion="8194eb72675893d6f41f793667b692c375c3a01b"/>
+		<Metadata name="InformationRegister.KFK_МаршрутизацияОрганизаций.RecordSetModule" id="d5c37c7a-eff3-4402-ac73-b618a725e4ca.1" configVersion="198037ad3c5fbc8574548f2ae07c3666a49d68c3"/>
 		<Metadata name="InformationRegister.KFK_НастройкиКонтуров" id="05347f6f-f5f2-452e-8b11-d2f87f4d2642" configVersion="563f8913edae34e560e22103a72ed7990ff72d65">
 			<Metadata name="InformationRegister.KFK_НастройкиКонтуров.Resource.ВидНоменклатурыПоУмолчанию" id="0ca1af11-cb59-407c-a111-dd66ed5d33c4"/>
 			<Metadata name="InformationRegister.KFK_НастройкиКонтуров.Resource.Отправитель" id="1b3e71af-f93e-4c4d-9f63-533a03d27349"/>
@@ -523,7 +523,7 @@
 			<Metadata name="InformationRegister.KFK_НастройкиОбъектовОбмена.Resource.ИсходящийОбменВключен" id="cabf7e19-3dce-4f5a-b8f3-7fb93f70ec17"/>
 			<Metadata name="InformationRegister.KFK_НастройкиОбъектовОбмена.Resource.ОкноОжиданияСсылокМинут" id="d70290b6-f879-43c1-be1e-2a4cf2ff1ff1"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_НастройкиОбъектовОбмена.RecordSetModule" id="d2d8ba9e-6e15-46ee-b9d7-e85e9078c4b2.1" configVersion="8194eb72675893d6f41f793667b692c375c3a01b"/>
+		<Metadata name="InformationRegister.KFK_НастройкиОбъектовОбмена.RecordSetModule" id="d2d8ba9e-6e15-46ee-b9d7-e85e9078c4b2.1" configVersion="198037ad3c5fbc8574548f2ae07c3666a49d68c3"/>
 		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена" id="0df42959-b6bd-4590-ab69-a24b87cefa71" configVersion="8b71816fc5c9da7de9245cc4cf21316a93082656">
 			<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.Dimension.Действие" id="2e880aca-92db-4dce-bae3-0da21f90abcb"/>
 			<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.Attribute.ИдентификаторМетаданных" id="71841a0f-a1dd-4a0a-ba4f-5670ef882ff7"/>
@@ -539,8 +539,8 @@
 		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.Form.ФормаЗаписи.Form" id="dcc50dd7-bf3c-4c04-8dd0-cd430bf33dd1.0" configVersion="cabad7d5bdc972f9b0b76edb794338ad8d8dbd5d"/>
 		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.Form.ФормаСписка" id="a0dbc81b-7360-4a09-b962-8308af1b9300" configVersion="3fa5807ccf10bc9bcf99d59f9f7a917cda6081e5"/>
 		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.Form.ФормаСписка.Form" id="a0dbc81b-7360-4a09-b962-8308af1b9300.0" configVersion="7f0d5761bb5e8c280bfc56c523b6683186663d52"/>
-		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.ManagerModule" id="0df42959-b6bd-4590-ab69-a24b87cefa71.2" configVersion="6680458b92368cbb324931774df38c0f9edf1e0c"/>
-		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.RecordSetModule" id="0df42959-b6bd-4590-ab69-a24b87cefa71.1" configVersion="471b2e0e090fe094e1ea701e9cc76052fc61cfa3"/>
+		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.ManagerModule" id="0df42959-b6bd-4590-ab69-a24b87cefa71.2" configVersion="5b51d29440026640308140efb3f58660c26005f5"/>
+		<Metadata name="InformationRegister.KFK_ОчередьДействийПослеОбмена.RecordSetModule" id="0df42959-b6bd-4590-ab69-a24b87cefa71.1" configVersion="98ec7d44cd5fc0f4c7a6234be106588a6e2f511a"/>
 		<Metadata name="InformationRegister.KFK_ОчередьРазделов" id="c8f8791d-26b9-47bf-a1c6-0e54455b04a4" configVersion="6fa4889a0e7019634e13880bb67d1d394f465209">
 			<Metadata name="InformationRegister.KFK_ОчередьРазделов.Resource.СостояниеГоловы" id="0a1ddc29-7736-49b2-8bcd-62952fb00671"/>
 			<Metadata name="InformationRegister.KFK_ОчередьРазделов.Resource.ИдентификаторСообщения" id="274bdca7-eb3a-4f77-a8cc-f9f647cc29d4"/>
@@ -551,7 +551,7 @@
 			<Metadata name="InformationRegister.KFK_ОчередьРазделов.Dimension.ГруппаПотребителя" id="c2da1ab0-7e22-49cb-aec6-ebc0c47419fb"/>
 			<Metadata name="InformationRegister.KFK_ОчередьРазделов.Resource.АрендаДо" id="d1df8c05-6d62-493b-bfa3-9a657eb75144"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_ОчередьРазделов.RecordSetModule" id="c8f8791d-26b9-47bf-a1c6-0e54455b04a4.1" configVersion="be0549e0dfc911b35df70840393215b3aff71bfd"/>
+		<Metadata name="InformationRegister.KFK_ОчередьРазделов.RecordSetModule" id="c8f8791d-26b9-47bf-a1c6-0e54455b04a4.1" configVersion="086349689a0dd0159a9867232e2ac0843e87bf2a"/>
 		<Metadata name="InformationRegister.KFK_ПравилаОбработкиДанныхТопиков" id="bc99b9c4-0d39-4724-9a4a-19106ec542d6" configVersion="7b606d47b27c8e3a082d6e175937bd418b41a085">
 			<Metadata name="InformationRegister.KFK_ПравилаОбработкиДанныхТопиков.Dimension.Раздел" id="7e4d978c-4d33-4050-ad47-501787eb6c1a"/>
 			<Metadata name="InformationRegister.KFK_ПравилаОбработкиДанныхТопиков.Dimension.Топик" id="94a96fde-358b-48c9-bfc0-f3296927157b"/>
@@ -632,13 +632,13 @@
 			<Metadata name="InformationRegister.KFK_СостоянияСмещений.Dimension.Раздел" id="d7462f12-3ad3-483c-8eed-a5916a0cb715"/>
 			<Metadata name="InformationRegister.KFK_СостоянияСмещений.Resource.Состояние" id="e788faa5-7549-40b0-9065-f50d94eecad6"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_СостоянияСмещений.RecordSetModule" id="d1643679-9da2-4a61-aae6-a27751315fdb.1" configVersion="8194eb72675893d6f41f793667b692c375c3a01b"/>
+		<Metadata name="InformationRegister.KFK_СостоянияСмещений.RecordSetModule" id="d1643679-9da2-4a61-aae6-a27751315fdb.1" configVersion="198037ad3c5fbc8574548f2ae07c3666a49d68c3"/>
 		<Metadata name="InformationRegister.KFK_СтавкиНДСПортала" id="96a18da5-2571-488a-84f2-9b53b3412205" configVersion="08d287663a4de55b375e50af50c8b0888fd2c8ea">
 			<Metadata name="InformationRegister.KFK_СтавкиНДСПортала.Dimension.ПроцентНДС" id="45bc1ec3-1c21-45d3-b773-36a6d78f1fc1"/>
 			<Metadata name="InformationRegister.KFK_СтавкиНДСПортала.Resource.СтавкаНДС" id="5d45836d-94e6-45b0-adf3-84f7c759c934"/>
 			<Metadata name="InformationRegister.KFK_СтавкиНДСПортала.Dimension.КодКонтура" id="88b2a96f-1092-47d0-950c-f3b0403aab58"/>
 		</Metadata>
-		<Metadata name="InformationRegister.KFK_СтавкиНДСПортала.RecordSetModule" id="96a18da5-2571-488a-84f2-9b53b3412205.1" configVersion="1067f88dab4b281b0cc3626c98c2c5b450e6ebb1"/>
+		<Metadata name="InformationRegister.KFK_СтавкиНДСПортала.RecordSetModule" id="96a18da5-2571-488a-84f2-9b53b3412205.1" configVersion="66ee52044fe5ad3b7c21d715c20f9d37c507efe3"/>
 		<Metadata name="Language.Русский" id="676d90a3-5858-4476-b58c-6b5470f8d6ee" configVersion="3f442ac728c82326e6852012533ccdc39943d237"/>
 		<Metadata name="Role.KFK_ДиагностикаОбмена" id="5b1e5371-f58b-44bf-a653-7412361c7446" configVersion="c9eff5052b37674a2eca8a93774d5ccaef028d2a"/>
 		<Metadata name="Role.KFK_ДиагностикаОбмена.Rights" id="5b1e5371-f58b-44bf-a653-7412361c7446.0" configVersion="108f91e5d09e90a88ffeed52e89d4810a299a9c0"/>
