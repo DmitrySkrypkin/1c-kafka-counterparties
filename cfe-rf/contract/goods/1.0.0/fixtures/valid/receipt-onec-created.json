@@ -1,0 +1,59 @@
+{
+  "source": "Исходящее поступление 1С: без id, number — номер 1С, is_marked_delete 0.",
+  "headers": {
+    "sender": "1c-rf",
+    "correlation-id": "3f2d4c8e-9a1b-4c5d-8e6f-0a1b2c3d4e5f",
+    "timestamp-ms": "1795072194",
+    "id": "86613268-0f5f-4c69-b445-2691cdbe7510",
+    "type": "receipt.created",
+    "version": "1.0.0",
+    "organization-id": "1"
+  },
+  "value": {
+    "uid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+    "number": "00БП-000017",
+    "released_at": "2026-11-18T00:00:00+03:00",
+    "sum": 2440.0,
+    "is_marked_delete": 0,
+    "contragent": {
+      "id": 42,
+      "uid": "c1c2c3c4-d5d6-4e7f-8a9b-2c3d4e5f6a7b",
+      "name": "ООО Поставщик"
+    },
+    "organization": {
+      "id": 1,
+      "uid": "b1b2b3b4-c5c6-4d7e-8f9a-1b2c3d4e5f6a",
+      "name": "ООО АНКАС"
+    },
+    "currency": {
+      "id": 1,
+      "rcc": 643
+    },
+    "storehouse": {
+      "id": 3,
+      "uid": "d1d2d3d4-e5e6-4f7a-8b9c-3d4e5f6a7b8c"
+    },
+    "waybill": {
+      "number": "НКЛ-002",
+      "date": "2026-11-18"
+    },
+    "products": [
+      {
+        "uid": "e1e2e3e4-f5f6-4a7b-8c9d-4e5f6a7b8c9d",
+        "quantity": 2,
+        "price": 1000.0,
+        "sum": 2000.0,
+        "sum_vat": 360.66,
+        "vat_percent": 22
+      },
+      {
+        "uid": "f1f2f3f4-a5a6-4b7c-8d9e-5f6a7b8c9d0e",
+        "quantity": 1,
+        "price": 440.0,
+        "sum": 440.0,
+        "sum_vat": 79.34,
+        "vat_percent": 22
+      }
+    ]
+  }
+}

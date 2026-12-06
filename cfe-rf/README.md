@@ -1,1 +1,4 @@
-Расширение для RF. Установка и проверка описаны в README.md корня репозитория и в docs/.
+﻿# CFE RF delivery
+
+See root README.md and docs/.
+

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "goods-exchange/1.0.0/status-headers.schema.json",
+  "title": "Заголовки статусов receipt/shipment/transfer .exchange_*",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "sender",
+    "correlation-id",
+    "timestamp-ms",
+    "id",
+    "type",
+    "version"
+  ],
+  "properties": {
+    "sender": {
+      "type": "string",
+      "minLength": 1
+    },
+    "correlation-id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+    },
+    "causation-id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+      "description": "id сообщения, на которое отвечает статус. 1С передаёт всегда; статус портала без него сопоставляется по correlation-id."
+    },
+    "timestamp-ms": {
+      "type": "string",
+      "pattern": "^([0-9]{10}|[0-9]{13})$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "receipt.exchange_started",
+        "receipt.exchange_completed",
+        "receipt.exchange_failed",
+        "receipt_exchange_started",
+        "receipt_exchange_completed",
+        "receipt_exchange_failed",
+        "shipment.exchange_started",
+        "shipment.exchange_completed",
+        "shipment.exchange_failed",
+        "shipment_exchange_started",
+        "shipment_exchange_completed",
+        "shipment_exchange_failed",
+        "transfer.exchange_started",
+        "transfer.exchange_completed",
+        "transfer.exchange_failed",
+        "transfer_exchange_started",
+        "transfer_exchange_completed",
+        "transfer_exchange_failed"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+    }
+  }
+}

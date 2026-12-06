@@ -159,6 +159,9 @@
 			<CommonModule>KFK_ИсходящиеСнимкиСервер</CommonModule>
 			<CommonModule>KFK_АдаптерНоменклатурыСервер</CommonModule>
 			<CommonModule>KFK_АдаптерСчетовСервер</CommonModule>
+			<CommonModule>KFK_АдаптерПеремещенийСервер</CommonModule>
+			<CommonModule>KFK_АдаптерРеализацийСервер</CommonModule>
+			<CommonModule>KFK_АдаптерПоступленийСервер</CommonModule>
 			<EventSubscription>KFK_РегистрацияИсходящегоКонтрагента</EventSubscription>
 			<EventSubscription>KFK_РегистрацияИсходящегоКонтрагентаПриЗаписи</EventSubscription>
 			<EventSubscription>KFK_СбросКлючейБанковскогоСчета</EventSubscription>
@@ -167,6 +170,7 @@
 			<EventSubscription>KFK_РегистрацияИсходящейНоменклатурыПриЗаписи</EventSubscription>
 			<EventSubscription>KFK_РегистрацияИсходящегоСчета</EventSubscription>
 			<EventSubscription>KFK_РегистрацияИсходящегоСчетаПриЗаписи</EventSubscription>
+			<EventSubscription>KFK_ПроведениеТоварныхДокументов</EventSubscription>
 			<ScheduledJob>KFK_ЗаданиеМониторингаКонсьюмеров</ScheduledJob>
 			<ScheduledJob>KFK_ЗаданиеОчисткиХранения</ScheduledJob>
 			<ScheduledJob>KFK_ЗаданиеПубликацииИсходящихСнимков</ScheduledJob>
@@ -211,6 +215,9 @@
 			<Catalog>КлассификаторЕдиницИзмерения</Catalog>
 			<Catalog>Склады</Catalog>
 			<Document>СчетНаОплатуПокупателю</Document>
+			<Document>ПоступлениеТоваровУслуг</Document>
+			<Document>РеализацияТоваровУслуг</Document>
+			<Document>ПеремещениеТоваров</Document>
 			<Enum>KFK_СтатусыСообщений</Enum>
 			<Enum>KFK_СтатусыЗаданийОбработкиОчереди</Enum>
 			<Enum>KFK_ВидыОбработкиОчереди</Enum>
@@ -245,6 +252,7 @@
 			<Enum>KFK_СостоянияИсходящегоСнимка</Enum>
 			<Enum>KFK_ВидыОбъектовОбмена</Enum>
 			<Enum>ВидыСтавокНДС</Enum>
+			<Enum>KFK_ИсточникиДокументов</Enum>
 			<DataProcessor>KFK_КонсольЗаданий</DataProcessor>
 			<DataProcessor>KFK_Продюсер</DataProcessor>
 			<DataProcessor>KFK_РабочийСтол</DataProcessor>
@@ -269,6 +277,7 @@
 			<InformationRegister>KFK_ИсходящиеСнимки</InformationRegister>
 			<InformationRegister>KFK_НастройкиОбъектовОбмена</InformationRegister>
 			<InformationRegister>KFK_СтавкиНДСПортала</InformationRegister>
+			<InformationRegister>KFK_СостояниеДокументовОбмена</InformationRegister>
 			<ChartOfAccounts>Хозрасчетный</ChartOfAccounts>
 		</ChildObjects>
 	</Configuration>

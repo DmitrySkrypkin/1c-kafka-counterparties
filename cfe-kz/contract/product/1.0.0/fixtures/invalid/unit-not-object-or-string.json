@@ -1,0 +1,23 @@
+{
+  "source": "unit числом: не объект {okei} и не строка с кодом UN/ECE.",
+  "headers": {
+    "sender": "corp",
+    "correlation-id": "5ce6cd28-bec9-45cd-ab8b-e717ac180139",
+    "timestamp-ms": "1795072194466",
+    "id": "0f4a3d1e-6c55-4b8e-9a35-3f2d8a1b7c10",
+    "type": "product.updated",
+    "version": "1.0.0"
+  },
+  "value": {
+    "id": 6,
+    "uid": "11111111-2222-4333-8444-666666666666",
+    "name": "Кабель",
+    "unit": 796
+  },
+  "expectedErrors": [
+    {
+      "code": "INVALID_FORMAT",
+      "path": "unit"
+    }
+  ]
+}

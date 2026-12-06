@@ -40,7 +40,7 @@ A product message SHALL carry headers `id`, `correlation-id`, `type`, `version`,
 
 ### Requirement: Product body contract
 
-Inbound body schema `1.0.0` SHALL require `uid` (string 36) and `name` (non-empty string). `id` SHALL be optional and SHALL NOT be used by 1C. `article`, `weight`, `country` (`{id, oksm}`), `unit` (`{okei}`: 3-digit string) and `is_service` (boolean, default false) SHALL be optional and nullable. Unknown fields, including `vat_percent`, SHALL be ignored.
+Inbound body schema `1.0.0` SHALL require `uid` (string 36) and `name` (non-empty string). `id` SHALL be optional and SHALL NOT be used by 1C. `article`, `weight`, `country` (`{id, oksm}`), `unit` (`{okei}`: 3-digit string, or a UN/ECE code) and `is_service` (boolean, default false) SHALL be optional and nullable. Unknown fields, including `vat_percent`, SHALL be ignored.
 
 **Definition of Done:** valid and invalid fixtures for each field pass or fail schema `1.0.0` with the expected code.
 
@@ -108,7 +108,7 @@ When no product matches, a contour SHALL create an item with `uid` as its refere
 
 ### Requirement: Optional product attributes on creation
 
-On creation, `unit.okei` SHALL find the unit by code or add it from the built-in OKEI classifier, and `is_service` SHALL set the service flag; a missing field SHALL take the default. The VAT kind SHALL always come from the contour default; product `vat_percent` SHALL NOT be used. These fields SHALL NOT change an existing product. A code absent from OKEI SHALL fail with `REFERENCE_NOT_FOUND` for `unit.okei`.
+On creation, `unit` SHALL find the unit by OKEI code or add it from the built-in OKEI classifier, and `is_service` SHALL set the service flag; a missing field SHALL take the default. The VAT kind SHALL always come from the contour default; product `vat_percent` SHALL NOT be used. These fields SHALL NOT change an existing product. A code absent from OKEI SHALL fail with `REFERENCE_NOT_FOUND` for `unit.okei`.
 
 **Definition of Done:** RF and KZ fixtures with and without each field; 1C query.
 
@@ -135,6 +135,10 @@ On creation, `unit.okei` SHALL find the unit by code or add it from the built-in
 #### Scenario: Unknown unit code
 - **WHEN** a new product arrives with a `unit.okei` absent from the built-in OKEI classifier
 - **THEN** failed is published with `REFERENCE_NOT_FOUND` for `unit.okei` and no product is created
+
+#### Scenario: Portal sends unit as a UN/ECE code
+- **WHEN** a new product arrives with `unit` `"PCE"`
+- **THEN** it is created with unit code `796`; an unmapped code such as `"XYZ"` gives the contour default unit and completed
 
 ### Requirement: Product field mapping
 

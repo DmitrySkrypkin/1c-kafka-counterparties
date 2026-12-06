@@ -13,7 +13,7 @@
 				<Representation>Text</Representation>
 				<DefaultButton>true</DefaultButton>
 				<CommandName>0</CommandName>
-				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="346"/>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="346" />
 			</Button>
 			<ButtonGroup name="КомандыФормы" id="347">
 				<Title>
@@ -23,19 +23,19 @@
 					</v8:item>
 				</Title>
 				<CommandSource>Form</CommandSource>
-				<ExtendedTooltip name="КомандыФормыРасширеннаяПодсказка" id="348"/>
+				<ExtendedTooltip name="КомандыФормыРасширеннаяПодсказка" id="348" />
 			</ButtonGroup>
 			<Button name="ФормаВыбратьФотографию" id="373">
 				<Type>CommandBarButton</Type>
 				<CommandName>0</CommandName>
 				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-				<ExtendedTooltip name="ФормаВыбратьФотографиюРасширеннаяПодсказка" id="374"/>
+				<ExtendedTooltip name="ФормаВыбратьФотографиюРасширеннаяПодсказка" id="374" />
 			</Button>
 			<Button name="ФормаОчиститьФотографию" id="356">
 				<Type>CommandBarButton</Type>
 				<CommandName>0</CommandName>
 				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-				<ExtendedTooltip name="ФормаОчиститьФотографиюРасширеннаяПодсказка" id="357"/>
+				<ExtendedTooltip name="ФормаОчиститьФотографиюРасширеннаяПодсказка" id="357" />
 			</Button>
 			<Popup name="ПодменюОтчеты" id="358">
 				<Title>
@@ -49,7 +49,7 @@
 					<xr:LoadTransparent>false</xr:LoadTransparent>
 				</Picture>
 				<Representation>PictureAndText</Representation>
-				<ExtendedTooltip name="ПодменюОтчетыРасширеннаяПодсказка" id="359"/>
+				<ExtendedTooltip name="ПодменюОтчетыРасширеннаяПодсказка" id="359" />
 				<ChildItems>
 					<ButtonGroup name="ПодменюОтчетыВажное" id="360">
 						<Title>
@@ -58,7 +58,7 @@
 								<v8:content>Подменю отчеты важное</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="ПодменюОтчетыВажноеРасширеннаяПодсказка" id="361"/>
+						<ExtendedTooltip name="ПодменюОтчетыВажноеРасширеннаяПодсказка" id="361" />
 					</ButtonGroup>
 					<ButtonGroup name="ПодменюОтчетыПерейти" id="362">
 						<Title>
@@ -73,7 +73,7 @@
 								<v8:content>Подменю отчеты важное</v8:content>
 							</v8:item>
 						</ToolTip>
-						<ExtendedTooltip name="ПодменюОтчетыПерейтиРасширеннаяПодсказка" id="363"/>
+						<ExtendedTooltip name="ПодменюОтчетыПерейтиРасширеннаяПодсказка" id="363" />
 					</ButtonGroup>
 					<ButtonGroup name="ПодменюОтчетыСмТакже" id="364">
 						<Title>
@@ -88,14 +88,14 @@
 								<v8:content>Подменю отчеты важное</v8:content>
 							</v8:item>
 						</ToolTip>
-						<ExtendedTooltip name="ПодменюОтчетыСмТакжеРасширеннаяПодсказка" id="365"/>
+						<ExtendedTooltip name="ПодменюОтчетыСмТакжеРасширеннаяПодсказка" id="365" />
 					</ButtonGroup>
 				</ChildItems>
 			</Popup>
 			<Button name="ФормаСправка" id="349">
 				<Type>CommandBarButton</Type>
 				<CommandName>0</CommandName>
-				<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="350"/>
+				<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="350" />
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
@@ -110,7 +110,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаСлужебныйПользовательРасширеннаяПодсказка" id="339"/>
+			<ExtendedTooltip name="ГруппаСлужебныйПользовательРасширеннаяПодсказка" id="339" />
 			<ChildItems>
 				<PictureDecoration name="СлужебныйПользовательКартинка" id="340">
 					<Title formatted="false">
@@ -124,8 +124,8 @@
 						<xr:LoadTransparent>false</xr:LoadTransparent>
 					</Picture>
 					<FileDragMode>AsFile</FileDragMode>
-					<ContextMenu name="СлужебныйПользовательКартинкаКонтекстноеМеню" id="341"/>
-					<ExtendedTooltip name="СлужебныйПользовательКартинкаРасширеннаяПодсказка" id="342"/>
+					<ContextMenu name="СлужебныйПользовательКартинкаКонтекстноеМеню" id="341" />
+					<ExtendedTooltip name="СлужебныйПользовательКартинкаРасширеннаяПодсказка" id="342" />
 				</PictureDecoration>
 				<LabelDecoration name="СлужебныйПользовательНадпись" id="335">
 					<AutoMaxWidth>false</AutoMaxWidth>
@@ -142,8 +142,8 @@
 скрывается при выборе и подборе, а также в списке пользователей.</v8:content>
 						</v8:item>
 					</ToolTip>
-					<ContextMenu name="СлужебныйПользовательНадписьКонтекстноеМеню" id="336"/>
-					<ExtendedTooltip name="СлужебныйПользовательНадписьРасширеннаяПодсказка" id="337"/>
+					<ContextMenu name="СлужебныйПользовательНадписьКонтекстноеМеню" id="336" />
+					<ExtendedTooltip name="СлужебныйПользовательНадписьРасширеннаяПодсказка" id="337" />
 				</LabelDecoration>
 			</ChildItems>
 		</UsualGroup>
@@ -157,7 +157,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>NormalSeparation</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="СвойстваОбработкаНесоответствияРасширеннаяПодсказка" id="208"/>
+			<ExtendedTooltip name="СвойстваОбработкаНесоответствияРасширеннаяПодсказка" id="208" />
 			<ChildItems>
 				<PictureDecoration name="СвойстваКартинкаПредупреждения" id="165">
 					<SkipOnInput>false</SkipOnInput>
@@ -172,8 +172,8 @@
 						<xr:LoadTransparent>false</xr:LoadTransparent>
 					</Picture>
 					<FileDragMode>AsFile</FileDragMode>
-					<ContextMenu name="СвойстваКартинкаПредупрежденияКонтекстноеМеню" id="166"/>
-					<ExtendedTooltip name="СвойстваКартинкаПредупрежденияРасширеннаяПодсказка" id="209"/>
+					<ContextMenu name="СвойстваКартинкаПредупрежденияКонтекстноеМеню" id="166" />
+					<ExtendedTooltip name="СвойстваКартинкаПредупрежденияРасширеннаяПодсказка" id="209" />
 				</PictureDecoration>
 				<UsualGroup name="СвойстваПояснениеИКоманды" id="167">
 					<Title>
@@ -186,7 +186,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="СвойстваПояснениеИКомандыРасширеннаяПодсказка" id="210"/>
+					<ExtendedTooltip name="СвойстваПояснениеИКомандыРасширеннаяПодсказка" id="210" />
 					<ChildItems>
 						<LabelDecoration name="СвойстваПояснениеНесоответствия" id="168">
 							<AutoMaxWidth>false</AutoMaxWidth>
@@ -206,8 +206,8 @@
 								</v8:item>
 							</ToolTip>
 							<VerticalAlign>Top</VerticalAlign>
-							<ContextMenu name="СвойстваПояснениеНесоответствияКонтекстноеМеню" id="169"/>
-							<ExtendedTooltip name="СвойстваПояснениеНесоответствияРасширеннаяПодсказка" id="211"/>
+							<ContextMenu name="СвойстваПояснениеНесоответствияКонтекстноеМеню" id="169" />
+							<ExtendedTooltip name="СвойстваПояснениеНесоответствияРасширеннаяПодсказка" id="211" />
 						</LabelDecoration>
 						<UsualGroup name="СвойстваКомандыУстраненияРазличий" id="263">
 							<Title>
@@ -219,13 +219,13 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="СвойстваКомандыУстраненияРазличийРасширеннаяПодсказка" id="264"/>
+							<ExtendedTooltip name="СвойстваКомандыУстраненияРазличийРасширеннаяПодсказка" id="264" />
 							<ChildItems>
 								<Button name="ЗаполнитьИзПользователяИБ" id="170">
 									<Type>UsualButton</Type>
 									<SkipOnInput>false</SkipOnInput>
 									<CommandName>0</CommandName>
-									<ExtendedTooltip name="ЗаполнитьИзПользователяИБРасширеннаяПодсказка" id="212"/>
+									<ExtendedTooltip name="ЗаполнитьИзПользователяИБРасширеннаяПодсказка" id="212" />
 								</Button>
 							</ChildItems>
 						</UsualGroup>
@@ -243,7 +243,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>NormalSeparation</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="СопоставлениеОбработкаНесоответствияРасширеннаяПодсказка" id="213"/>
+			<ExtendedTooltip name="СопоставлениеОбработкаНесоответствияРасширеннаяПодсказка" id="213" />
 			<ChildItems>
 				<PictureDecoration name="СопоставлениеКартинкаПредупреждения" id="172">
 					<SkipOnInput>false</SkipOnInput>
@@ -258,8 +258,8 @@
 						<xr:LoadTransparent>false</xr:LoadTransparent>
 					</Picture>
 					<FileDragMode>AsFile</FileDragMode>
-					<ContextMenu name="СопоставлениеКартинкаПредупрежденияКонтекстноеМеню" id="173"/>
-					<ExtendedTooltip name="СопоставлениеКартинкаПредупрежденияРасширеннаяПодсказка" id="214"/>
+					<ContextMenu name="СопоставлениеКартинкаПредупрежденияКонтекстноеМеню" id="173" />
+					<ExtendedTooltip name="СопоставлениеКартинкаПредупрежденияРасширеннаяПодсказка" id="214" />
 				</PictureDecoration>
 				<LabelDecoration name="СопоставлениеПояснениеНесоответствия" id="175">
 					<AutoMaxWidth>false</AutoMaxWidth>
@@ -273,8 +273,8 @@
 						</v8:item>
 					</Title>
 					<VerticalAlign>Center</VerticalAlign>
-					<ContextMenu name="СопоставлениеПояснениеНесоответствияКонтекстноеМеню" id="176"/>
-					<ExtendedTooltip name="СопоставлениеПояснениеНесоответствияРасширеннаяПодсказка" id="215"/>
+					<ContextMenu name="СопоставлениеПояснениеНесоответствияКонтекстноеМеню" id="176" />
+					<ExtendedTooltip name="СопоставлениеПояснениеНесоответствияРасширеннаяПодсказка" id="215" />
 				</LabelDecoration>
 			</ChildItems>
 		</UsualGroup>
@@ -289,7 +289,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="278"/>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="278" />
 			<ChildItems>
 				<PictureField name="Фотография" id="353">
 					<TitleLocation>None</TitleLocation>
@@ -317,16 +317,16 @@
 							<Button name="ФотографияКонтекстноеМенюВыбратьФотографию" id="371">
 								<Type>CommandBarButton</Type>
 								<CommandName>0</CommandName>
-								<ExtendedTooltip name="ФотографияКонтекстноеМенюВыбратьФотографиюРасширеннаяПодсказка" id="372"/>
+								<ExtendedTooltip name="ФотографияКонтекстноеМенюВыбратьФотографиюРасширеннаяПодсказка" id="372" />
 							</Button>
 							<Button name="ФотографияКонтекстноеМенюОчиститьФотографию" id="369">
 								<Type>CommandBarButton</Type>
 								<CommandName>0</CommandName>
-								<ExtendedTooltip name="ФотографияКонтекстноеМенюОчиститьФотографиюРасширеннаяПодсказка" id="370"/>
+								<ExtendedTooltip name="ФотографияКонтекстноеМенюОчиститьФотографиюРасширеннаяПодсказка" id="370" />
 							</Button>
 						</ChildItems>
 					</ContextMenu>
-					<ExtendedTooltip name="ФотографияРасширеннаяПодсказка" id="355"/>
+					<ExtendedTooltip name="ФотографияРасширеннаяПодсказка" id="355" />
 				</PictureField>
 				<UsualGroup name="ГруппаДанныеШапки" id="351">
 					<Title>
@@ -339,7 +339,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаДанныеШапкиРасширеннаяПодсказка" id="352"/>
+					<ExtendedTooltip name="ГруппаДанныеШапкиРасширеннаяПодсказка" id="352" />
 					<ChildItems>
 						<UsualGroup name="ГруппаНаименование" id="329">
 							<Title>
@@ -351,31 +351,31 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="330"/>
+							<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="330" />
 							<ChildItems>
 								<InputField name="Наименование" id="49">
 									<Width>22</Width>
 									<Wrap>false</Wrap>
 									<BorderColor>style:BorderColor</BorderColor>
-									<ContextMenu name="НаименованиеКонтекстноеМеню" id="50"/>
-									<ExtendedTooltip name="НаименованиеExtendedTooltip" id="216"/>
+									<ContextMenu name="НаименованиеКонтекстноеМеню" id="50" />
+									<ExtendedTooltip name="НаименованиеExtendedTooltip" id="216" />
 								</InputField>
 								<CheckBoxField name="Недействителен" id="194">
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
 									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="НедействителенКонтекстноеМеню" id="195"/>
-									<ExtendedTooltip name="НедействителенExtendedTooltip" id="217"/>
+									<ContextMenu name="НедействителенКонтекстноеМеню" id="195" />
+									<ExtendedTooltip name="НедействителенExtendedTooltip" id="217" />
 								</CheckBoxField>
 							</ChildItems>
 						</UsualGroup>
 						<InputField name="ФизическоеЛицо" id="296">
-							<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="297"/>
-							<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="298"/>
+							<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="297" />
+							<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="298" />
 						</InputField>
 						<InputField name="Подразделение" id="299">
-							<ContextMenu name="ПодразделениеКонтекстноеМеню" id="300"/>
-							<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="301"/>
+							<ContextMenu name="ПодразделениеКонтекстноеМеню" id="300" />
+							<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="301" />
 						</InputField>
 					</ChildItems>
 				</UsualGroup>
@@ -391,7 +391,7 @@
 			<Behavior>Usual</Behavior>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаВходВПрограммуРазрешенРасширеннаяПодсказка" id="266"/>
+			<ExtendedTooltip name="ГруппаВходВПрограммуРазрешенРасширеннаяПодсказка" id="266" />
 			<ChildItems>
 				<CheckBoxField name="ВходВПрограммуРазрешен" id="99">
 					<TitleLocation>Right</TitleLocation>
@@ -403,8 +403,8 @@
 						</v8:item>
 					</ToolTip>
 					<CheckBoxType>Auto</CheckBoxType>
-					<ContextMenu name="ВходВПрограммуРазрешенКонтекстноеМеню" id="100"/>
-					<ExtendedTooltip name="ВходВПрограммуРазрешенРасширеннаяПодсказка" id="218"/>
+					<ContextMenu name="ВходВПрограммуРазрешенКонтекстноеМеню" id="100" />
+					<ExtendedTooltip name="ВходВПрограммуРазрешенРасширеннаяПодсказка" id="218" />
 				</CheckBoxField>
 				<UsualGroup name="ГруппаНетПрав" id="411">
 					<Visible>false</Visible>
@@ -418,7 +418,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаНетПравРасширеннаяПодсказка" id="412"/>
+					<ExtendedTooltip name="ГруппаНетПравРасширеннаяПодсказка" id="412" />
 					<ChildItems>
 						<PictureDecoration name="НетПравКартинка" id="413">
 							<Title formatted="false">
@@ -431,8 +431,8 @@
 								<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
 								<xr:LoadTransparent>false</xr:LoadTransparent>
 							</Picture>
-							<ContextMenu name="НетПравКартинкаКонтекстноеМеню" id="414"/>
-							<ExtendedTooltip name="НетПравКартинкаРасширеннаяПодсказка" id="415"/>
+							<ContextMenu name="НетПравКартинкаКонтекстноеМеню" id="414" />
+							<ExtendedTooltip name="НетПравКартинкаРасширеннаяПодсказка" id="415" />
 						</PictureDecoration>
 						<LabelDecoration name="НетПравНадпись" id="416">
 							<Title formatted="false">
@@ -447,8 +447,8 @@
 									<v8:content>Пользователю не назначены права доступа (нет ни одной роли)</v8:content>
 								</v8:item>
 							</ToolTip>
-							<ContextMenu name="НетПравНадписьКонтекстноеМеню" id="417"/>
-							<ExtendedTooltip name="НетПравНадписьРасширеннаяПодсказка" id="418"/>
+							<ContextMenu name="НетПравНадписьКонтекстноеМеню" id="417" />
+							<ExtendedTooltip name="НетПравНадписьРасширеннаяПодсказка" id="418" />
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
@@ -464,7 +464,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаНетПравНаЗапускРасширеннаяПодсказка" id="420"/>
+					<ExtendedTooltip name="ГруппаНетПравНаЗапускРасширеннаяПодсказка" id="420" />
 					<ChildItems>
 						<PictureDecoration name="НетПравНаЗапускКартина" id="421">
 							<Title formatted="false">
@@ -477,8 +477,8 @@
 								<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
 								<xr:LoadTransparent>false</xr:LoadTransparent>
 							</Picture>
-							<ContextMenu name="НетПравНаЗапускКартинаКонтекстноеМеню" id="422"/>
-							<ExtendedTooltip name="НетПравНаЗапускКартинаРасширеннаяПодсказка" id="423"/>
+							<ContextMenu name="НетПравНаЗапускКартинаКонтекстноеМеню" id="422" />
+							<ExtendedTooltip name="НетПравНаЗапускКартинаРасширеннаяПодсказка" id="423" />
 						</PictureDecoration>
 						<LabelDecoration name="НетПравНаЗапускНадпись" id="424">
 							<Title formatted="false">
@@ -494,8 +494,8 @@
 (например, тонкий клиент, веб-клиент)</v8:content>
 								</v8:item>
 							</ToolTip>
-							<ContextMenu name="НетПравНаЗапускНадписьКонтекстноеМеню" id="425"/>
-							<ExtendedTooltip name="НетПравНаЗапускНадписьРасширеннаяПодсказка" id="426"/>
+							<ContextMenu name="НетПравНаЗапускНадписьКонтекстноеМеню" id="425" />
+							<ExtendedTooltip name="НетПравНаЗапускНадписьРасширеннаяПодсказка" id="426" />
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
@@ -511,7 +511,7 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаНетПравНаВходРасширеннаяПодсказка" id="441"/>
+					<ExtendedTooltip name="ГруппаНетПравНаВходРасширеннаяПодсказка" id="441" />
 					<ChildItems>
 						<PictureDecoration name="НетПравНаВходКартинка" id="442">
 							<Title formatted="false">
@@ -524,8 +524,8 @@
 								<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
 								<xr:LoadTransparent>false</xr:LoadTransparent>
 							</Picture>
-							<ContextMenu name="НетПравНаВходКартинкаКонтекстноеМеню" id="443"/>
-							<ExtendedTooltip name="НетПравНаВходКартинкаРасширеннаяПодсказка" id="444"/>
+							<ContextMenu name="НетПравНаВходКартинкаКонтекстноеМеню" id="443" />
+							<ExtendedTooltip name="НетПравНаВходКартинкаРасширеннаяПодсказка" id="444" />
 						</PictureDecoration>
 						<LabelDecoration name="НетПравНаВходНадпись" id="445">
 							<Title formatted="false">
@@ -540,8 +540,8 @@
 									<v8:content>Пользователю не назначены минимальные права для работы в программе</v8:content>
 								</v8:item>
 							</ToolTip>
-							<ContextMenu name="НетПравНаВходНадписьКонтекстноеМеню" id="446"/>
-							<ExtendedTooltip name="НетПравНаВходНадписьРасширеннаяПодсказка" id="447"/>
+							<ContextMenu name="НетПравНаВходНадписьКонтекстноеМеню" id="446" />
+							<ExtendedTooltip name="НетПравНаВходНадписьРасширеннаяПодсказка" id="447" />
 						</LabelDecoration>
 					</ChildItems>
 				</UsualGroup>
@@ -556,12 +556,12 @@
 					<Behavior>Usual</Behavior>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаИзменитьОграничениеРасширеннаяПодсказка" id="332"/>
+					<ExtendedTooltip name="ГруппаИзменитьОграничениеРасширеннаяПодсказка" id="332" />
 					<ChildItems>
 						<Button name="ИзменитьОграничениеНаВходВПрограмму" id="333">
 							<Type>Hyperlink</Type>
 							<CommandName>0</CommandName>
-							<ExtendedTooltip name="ИзменитьОграничениеНаВходВПрограммуРасширеннаяПодсказка" id="334"/>
+							<ExtendedTooltip name="ИзменитьОграничениеНаВходВПрограммуРасширеннаяПодсказка" id="334" />
 						</Button>
 					</ChildItems>
 				</UsualGroup>
@@ -581,8 +581,8 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<ContextMenu name="РекомендуетсяПроверитьНастройкиДляВходаКонтекстноеМеню" id="268"/>
-					<ExtendedTooltip name="РекомендуетсяПроверитьНастройкиДляВходаРасширеннаяПодсказка" id="269"/>
+					<ContextMenu name="РекомендуетсяПроверитьНастройкиДляВходаКонтекстноеМеню" id="268" />
+					<ExtendedTooltip name="РекомендуетсяПроверитьНастройкиДляВходаРасширеннаяПодсказка" id="269" />
 				</LabelDecoration>
 			</ChildItems>
 		</UsualGroup>
@@ -594,7 +594,7 @@
 				</v8:item>
 			</Title>
 			<PagesRepresentation>TabsOnTop</PagesRepresentation>
-			<ExtendedTooltip name="СтраницыExtendedTooltip" id="219"/>
+			<ExtendedTooltip name="СтраницыExtendedTooltip" id="219" />
 			<ChildItems>
 				<Page name="Главное" id="65">
 					<Title>
@@ -603,7 +603,7 @@
 							<v8:content>Главное</v8:content>
 						</v8:item>
 					</Title>
-					<ExtendedTooltip name="ГлавноеРасширеннаяПодсказка" id="220"/>
+					<ExtendedTooltip name="ГлавноеРасширеннаяПодсказка" id="220" />
 					<ChildItems>
 						<UsualGroup name="ИмяЭлектроннаяПочтаТелефон" id="384">
 							<Title>
@@ -617,7 +617,7 @@
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
 							<ThroughAlign>Use</ThroughAlign>
-							<ExtendedTooltip name="ИмяЭлектроннаяПочтаТелефонРасширеннаяПодсказка" id="385"/>
+							<ExtendedTooltip name="ИмяЭлектроннаяПочтаТелефонРасширеннаяПодсказка" id="385" />
 							<ChildItems>
 								<UsualGroup name="ГруппаИмя" id="409">
 									<Title>
@@ -629,12 +629,12 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаИмяРасширеннаяПодсказка" id="410"/>
+									<ExtendedTooltip name="ГруппаИмяРасширеннаяПодсказка" id="410" />
 									<ChildItems>
 										<InputField name="ПользовательИБИмя" id="95">
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
-											<ContextMenu name="ПользовательИБИмяКонтекстноеМеню" id="96"/>
-											<ExtendedTooltip name="ПользовательИБИмяРасширеннаяПодсказка" id="222"/>
+											<ContextMenu name="ПользовательИБИмяКонтекстноеМеню" id="96" />
+											<ExtendedTooltip name="ПользовательИБИмяРасширеннаяПодсказка" id="222" />
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
@@ -649,16 +649,16 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="402"/>
+									<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="402" />
 									<ChildItems>
 										<InputField name="КонтактнаяИнформацияПолеEmailПользователя" id="395">
-											<ContextMenu name="КонтактнаяИнформацияПолеEmailПользователяКонтекстноеМеню" id="396"/>
-											<ExtendedTooltip name="КонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="397"/>
+											<ContextMenu name="КонтактнаяИнформацияПолеEmailПользователяКонтекстноеМеню" id="396" />
+											<ExtendedTooltip name="КонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="397" />
 										</InputField>
 										<Button name="КомандаКонтактнаяИнформацияПолеEmailПользователя" id="405">
 											<Type>UsualButton</Type>
 											<CommandName>0</CommandName>
-											<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="406"/>
+											<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="406" />
 										</Button>
 									</ChildItems>
 								</UsualGroup>
@@ -673,17 +673,17 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="404"/>
+									<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="404" />
 									<ChildItems>
 										<InputField name="КонтактнаяИнформацияПолеТелефонПользователя" id="398">
 											<ChoiceButton>true</ChoiceButton>
-											<ContextMenu name="КонтактнаяИнформацияПолеТелефонПользователяКонтекстноеМеню" id="399"/>
-											<ExtendedTooltip name="КонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="400"/>
+											<ContextMenu name="КонтактнаяИнформацияПолеТелефонПользователяКонтекстноеМеню" id="399" />
+											<ExtendedTooltip name="КонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="400" />
 										</InputField>
 										<Button name="КомандаКонтактнаяИнформацияПолеТелефонПользователя" id="407">
 											<Type>UsualButton</Type>
 											<CommandName>0</CommandName>
-											<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="408"/>
+											<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="408" />
 										</Button>
 									</ChildItems>
 								</UsualGroup>
@@ -700,7 +700,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="СвойстваПользователяИБРасширеннаяПодсказка" id="221"/>
+							<ExtendedTooltip name="СвойстваПользователяИБРасширеннаяПодсказка" id="221" />
 							<ChildItems>
 								<UsualGroup name="СвойстваАутентификации" id="389">
 									<Title>
@@ -712,7 +712,7 @@
 									<Behavior>Usual</Behavior>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="СвойстваАутентификацииРасширеннаяПодсказка" id="390"/>
+									<ExtendedTooltip name="СвойстваАутентификацииРасширеннаяПодсказка" id="390" />
 									<ChildItems>
 										<UsualGroup name="СвойстваАутентификации1СПредприятия" id="10">
 											<Title>
@@ -725,7 +725,7 @@
 											<Behavior>Usual</Behavior>
 											<Representation>NormalSeparation</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="СвойстваАутентификации1СПредприятияExtendedTooltip" id="223"/>
+											<ExtendedTooltip name="СвойстваАутентификации1СПредприятияExtendedTooltip" id="223" />
 											<ChildItems>
 												<CheckBoxField name="ПользовательИБАутентификацияСтандартная" id="19">
 													<TitleLocation>Right</TitleLocation>
@@ -738,8 +738,8 @@
 													</ToolTip>
 													<FooterHorizontalAlign>Left</FooterHorizontalAlign>
 													<CheckBoxType>Auto</CheckBoxType>
-													<ContextMenu name="ПользовательИБАутентификацияСтандартнаяКонтекстноеМеню" id="20"/>
-													<ExtendedTooltip name="ПользовательИБАутентификацияСтандартнаяРасширеннаяПодсказка" id="224"/>
+													<ContextMenu name="ПользовательИБАутентификацияСтандартнаяКонтекстноеМеню" id="20" />
+													<ExtendedTooltip name="ПользовательИБАутентификацияСтандартнаяРасширеннаяПодсказка" id="224" />
 												</CheckBoxField>
 												<UsualGroup name="ГруппаОтступ" id="270">
 													<Title>
@@ -751,11 +751,11 @@
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="ГруппаОтступРасширеннаяПодсказка" id="271"/>
+													<ExtendedTooltip name="ГруппаОтступРасширеннаяПодсказка" id="271" />
 													<ChildItems>
 														<LabelDecoration name="Отступ" id="272">
-															<ContextMenu name="ОтступКонтекстноеМеню" id="273"/>
-															<ExtendedTooltip name="ОтступРасширеннаяПодсказка" id="274"/>
+															<ContextMenu name="ОтступКонтекстноеМеню" id="273" />
+															<ExtendedTooltip name="ОтступРасширеннаяПодсказка" id="274" />
 														</LabelDecoration>
 														<UsualGroup name="ПараметрыАутентификации1СПредприятия" id="201">
 															<Title>
@@ -768,7 +768,7 @@
 															<Behavior>Usual</Behavior>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
-															<ExtendedTooltip name="ПараметрыАутентификации1СПредприятияРасширеннаяПодсказка" id="225"/>
+															<ExtendedTooltip name="ПараметрыАутентификации1СПредприятияРасширеннаяПодсказка" id="225" />
 															<ChildItems>
 																<UsualGroup name="ГруппаПароль" id="319">
 																	<Title>
@@ -780,7 +780,7 @@
 																	<Behavior>Usual</Behavior>
 																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="ГруппаПарольРасширеннаяПодсказка" id="320"/>
+																	<ExtendedTooltip name="ГруппаПарольРасширеннаяПодсказка" id="320" />
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНаличиеПароля" id="321">
 																			<AutoMaxWidth>false</AutoMaxWidth>
@@ -790,13 +790,13 @@
 																					<v8:content>Пустой пароль</v8:content>
 																				</v8:item>
 																			</Title>
-																			<ContextMenu name="НадписьНаличиеПароляКонтекстноеМеню" id="322"/>
-																			<ExtendedTooltip name="НадписьНаличиеПароляРасширеннаяПодсказка" id="323"/>
+																			<ContextMenu name="НадписьНаличиеПароляКонтекстноеМеню" id="322" />
+																			<ExtendedTooltip name="НадписьНаличиеПароляРасширеннаяПодсказка" id="323" />
 																		</LabelDecoration>
 																		<Button name="СменитьПароль" id="324">
 																			<Type>UsualButton</Type>
 																			<CommandName>0</CommandName>
-																			<ExtendedTooltip name="СменитьПарольРасширеннаяПодсказка" id="325"/>
+																			<ExtendedTooltip name="СменитьПарольРасширеннаяПодсказка" id="325" />
 																		</Button>
 																	</ChildItems>
 																</UsualGroup>
@@ -804,9 +804,9 @@
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
 																	<CheckBoxType>Auto</CheckBoxType>
-																	<ContextMenu name="ПотребоватьСменуПароляПриВходеКонтекстноеМеню" id="317"/>
+																	<ContextMenu name="ПотребоватьСменуПароляПриВходеКонтекстноеМеню" id="317" />
 																	<ExtendedTooltip name="ПотребоватьСменуПароляПриВходеРасширеннаяПодсказка" id="318">
-																		<Title formatted="true"/>
+																		<Title formatted="true" />
 																	</ExtendedTooltip>
 																</CheckBoxField>
 																<CheckBoxField name="ПользовательИБЗапрещеноИзменятьПароль" id="51">
@@ -820,14 +820,14 @@
 																		</v8:item>
 																	</ToolTip>
 																	<CheckBoxType>Auto</CheckBoxType>
-																	<ContextMenu name="ПользовательИБЗапрещеноИзменятьПарольКонтекстноеМеню" id="52"/>
-																	<ExtendedTooltip name="ПользовательИБЗапрещеноИзменятьПарольРасширеннаяПодсказка" id="229"/>
+																	<ContextMenu name="ПользовательИБЗапрещеноИзменятьПарольКонтекстноеМеню" id="52" />
+																	<ExtendedTooltip name="ПользовательИБЗапрещеноИзменятьПарольРасширеннаяПодсказка" id="229" />
 																</CheckBoxField>
 																<CheckBoxField name="ПользовательИБЗапрещеноВосстанавливатьПароль" id="366">
 																	<TitleLocation>Right</TitleLocation>
 																	<CheckBoxType>Auto</CheckBoxType>
-																	<ContextMenu name="ПользовательИБЗапрещеноВосстанавливатьПарольКонтекстноеМеню" id="367"/>
-																	<ExtendedTooltip name="ПользовательИБЗапрещеноВосстанавливатьПарольРасширеннаяПодсказка" id="368"/>
+																	<ContextMenu name="ПользовательИБЗапрещеноВосстанавливатьПарольКонтекстноеМеню" id="367" />
+																	<ExtendedTooltip name="ПользовательИБЗапрещеноВосстанавливатьПарольРасширеннаяПодсказка" id="368" />
 																</CheckBoxField>
 																<UsualGroup name="КонтактнаяИнформацияБК" id="448">
 																	<Title>
@@ -841,11 +841,11 @@
 																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
-																	<ExtendedTooltip name="КонтактнаяИнформацияБКРасширеннаяПодсказка" id="449"/>
+																	<ExtendedTooltip name="КонтактнаяИнформацияБКРасширеннаяПодсказка" id="449" />
 																	<ChildItems>
 																		<LabelDecoration name="Отступ1" id="450">
-																			<ContextMenu name="Отступ1КонтекстноеМеню" id="451"/>
-																			<ExtendedTooltip name="Отступ1РасширеннаяПодсказка" id="452"/>
+																			<ContextMenu name="Отступ1КонтекстноеМеню" id="451" />
+																			<ExtendedTooltip name="Отступ1РасширеннаяПодсказка" id="452" />
 																		</LabelDecoration>
 																		<LabelField name="ПользовательИБАдресЭлектроннойПочтыБК" id="453">
 																			<ToolTip>
@@ -857,8 +857,8 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<ContextMenu name="ПользовательИБАдресЭлектроннойПочтыБККонтекстноеМеню" id="454"/>
-																			<ExtendedTooltip name="ПользовательИБАдресЭлектроннойПочтыБКРасширеннаяПодсказка" id="455"/>
+																			<ContextMenu name="ПользовательИБАдресЭлектроннойПочтыБККонтекстноеМеню" id="454" />
+																			<ExtendedTooltip name="ПользовательИБАдресЭлектроннойПочтыБКРасширеннаяПодсказка" id="455" />
 																		</LabelField>
 																	</ChildItems>
 																</UsualGroup>
@@ -866,8 +866,8 @@
 																	<TitleLocation>Right</TitleLocation>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
 																	<CheckBoxType>Auto</CheckBoxType>
-																	<ContextMenu name="ПользовательИБПоказыватьВСпискеВыбораКонтекстноеМеню" id="26"/>
-																	<ExtendedTooltip name="ПользовательИБПоказыватьВСпискеВыбораРасширеннаяПодсказка" id="228"/>
+																	<ContextMenu name="ПользовательИБПоказыватьВСпискеВыбораКонтекстноеМеню" id="26" />
+																	<ExtendedTooltip name="ПользовательИБПоказыватьВСпискеВыбораРасширеннаяПодсказка" id="228" />
 																</CheckBoxField>
 															</ChildItems>
 														</UsualGroup>
@@ -886,7 +886,7 @@
 											<Behavior>Usual</Behavior>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
-											<ExtendedTooltip name="СвойстваАутентификацииДополнительныеРасширеннаяПодсказка" id="276"/>
+											<ExtendedTooltip name="СвойстваАутентификацииДополнительныеРасширеннаяПодсказка" id="276" />
 											<ChildItems>
 												<CheckBoxField name="ПользовательИБАутентификацияOpenID" id="205">
 													<TitleLocation>Right</TitleLocation>
@@ -899,13 +899,13 @@
 														</v8:item>
 													</ToolTip>
 													<CheckBoxType>Auto</CheckBoxType>
-													<ContextMenu name="ПользовательИБАутентификацияOpenIDКонтекстноеМеню" id="206"/>
-													<ExtendedTooltip name="ПользовательИБАутентификацияOpenIDРасширеннаяПодсказка" id="230"/>
+													<ContextMenu name="ПользовательИБАутентификацияOpenIDКонтекстноеМеню" id="206" />
+													<ExtendedTooltip name="ПользовательИБАутентификацияOpenIDРасширеннаяПодсказка" id="230" />
 												</CheckBoxField>
 												<CheckBoxField name="ПользовательИБАутентификацияOpenIDConnect" id="375">
 													<TitleLocation>Right</TitleLocation>
 													<CheckBoxType>Auto</CheckBoxType>
-													<ContextMenu name="ПользовательИБАутентификацияOpenIDConnectКонтекстноеМеню" id="376"/>
+													<ContextMenu name="ПользовательИБАутентификацияOpenIDConnectКонтекстноеМеню" id="376" />
 													<ExtendedTooltip name="ПользовательИБАутентификацияOpenIDConnectРасширеннаяПодсказка" id="377">
 														<Title formatted="false">
 															<v8:item>
@@ -920,7 +920,7 @@
 												<CheckBoxField name="ПользовательИБАутентификацияТокеномДоступа" id="378">
 													<TitleLocation>Right</TitleLocation>
 													<CheckBoxType>Auto</CheckBoxType>
-													<ContextMenu name="ПользовательИБАутентификацияТокеномДоступаКонтекстноеМеню" id="379"/>
+													<ContextMenu name="ПользовательИБАутентификацияТокеномДоступаКонтекстноеМеню" id="379" />
 													<ExtendedTooltip name="ПользовательИБАутентификацияТокеномДоступаРасширеннаяПодсказка" id="380">
 														<Title formatted="false">
 															<v8:item>
@@ -944,7 +944,7 @@
 													<Behavior>Usual</Behavior>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
-													<ExtendedTooltip name="СвойстваАутентификацииОСExtendedTooltip" id="231"/>
+													<ExtendedTooltip name="СвойстваАутентификацииОСExtendedTooltip" id="231" />
 													<ChildItems>
 														<CheckBoxField name="ПользовательИБАутентификацияОС" id="27">
 															<TitleLocation>Right</TitleLocation>
@@ -958,8 +958,8 @@
 															</ToolTip>
 															<FooterHorizontalAlign>Left</FooterHorizontalAlign>
 															<CheckBoxType>Auto</CheckBoxType>
-															<ContextMenu name="ПользовательИБАутентификацияОСКонтекстноеМеню" id="28"/>
-															<ExtendedTooltip name="ПользовательИБАутентификацияОСРасширеннаяПодсказка" id="232"/>
+															<ContextMenu name="ПользовательИБАутентификацияОСКонтекстноеМеню" id="28" />
+															<ExtendedTooltip name="ПользовательИБАутентификацияОСРасширеннаяПодсказка" id="232" />
 														</CheckBoxField>
 														<UsualGroup name="СвойстваПараметрыАутентификацииОС" id="202">
 															<Title>
@@ -971,12 +971,12 @@
 															<Behavior>Usual</Behavior>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
-															<ExtendedTooltip name="СвойстваПараметрыАутентификацииОСExtendedTooltip" id="233"/>
+															<ExtendedTooltip name="СвойстваПараметрыАутентификацииОСExtendedTooltip" id="233" />
 															<ChildItems>
 																<LabelDecoration name="ДекорацияОтступ" id="203">
 																	<AutoMaxWidth>false</AutoMaxWidth>
-																	<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="204"/>
-																	<ExtendedTooltip name="ДекорацияОтступExtendedTooltip" id="234"/>
+																	<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="204" />
+																	<ExtendedTooltip name="ДекорацияОтступExtendedTooltip" id="234" />
 																</LabelDecoration>
 																<InputField name="ПользовательИБПользовательОС" id="29">
 																	<TitleLocation>Left</TitleLocation>
@@ -990,8 +990,8 @@
 																	<Wrap>false</Wrap>
 																	<ChoiceButton>true</ChoiceButton>
 																	<BorderColor>style:BorderColor</BorderColor>
-																	<ContextMenu name="ПользовательИБПользовательОСКонтекстноеМеню" id="30"/>
-																	<ExtendedTooltip name="ПользовательИБПользовательОСРасширеннаяПодсказка" id="235"/>
+																	<ContextMenu name="ПользовательИБПользовательОСКонтекстноеМеню" id="30" />
+																	<ExtendedTooltip name="ПользовательИБПользовательОСРасширеннаяПодсказка" id="235" />
 																</InputField>
 															</ChildItems>
 														</UsualGroup>
@@ -1013,7 +1013,7 @@
 									<Representation>NormalSeparation</Representation>
 									<ChildItemsWidth>Equal</ChildItemsWidth>
 									<ShowTitle>false</ShowTitle>
-									<ExtendedTooltip name="СвойстваДополнительныеExtendedTooltip" id="236"/>
+									<ExtendedTooltip name="СвойстваДополнительныеExtendedTooltip" id="236" />
 									<ChildItems>
 										<InputField name="ПользовательИБЯзык" id="196">
 											<FooterHorizontalAlign>Left</FooterHorizontalAlign>
@@ -1021,13 +1021,13 @@
 											<ClearButton>true</ClearButton>
 											<ListChoiceMode>true</ListChoiceMode>
 											<BorderColor>style:BorderColor</BorderColor>
-											<ContextMenu name="ПользовательИБЯзыкКонтекстноеМеню" id="197"/>
-											<ExtendedTooltip name="ПользовательИБЯзыкРасширеннаяПодсказка" id="237"/>
+											<ContextMenu name="ПользовательИБЯзыкКонтекстноеМеню" id="197" />
+											<ExtendedTooltip name="ПользовательИБЯзыкРасширеннаяПодсказка" id="237" />
 										</InputField>
 										<InputField name="ПользовательИБРежимЗапуска" id="198">
 											<ListChoiceMode>true</ListChoiceMode>
-											<ContextMenu name="ПользовательИБРежимЗапускаКонтекстноеМеню" id="199"/>
-											<ExtendedTooltip name="ПользовательИБРежимЗапускаРасширеннаяПодсказка" id="238"/>
+											<ContextMenu name="ПользовательИБРежимЗапускаКонтекстноеМеню" id="199" />
+											<ExtendedTooltip name="ПользовательИБРежимЗапускаРасширеннаяПодсказка" id="238" />
 										</InputField>
 									</ChildItems>
 								</UsualGroup>
@@ -1042,7 +1042,7 @@
 							<v8:content>Разрешенные действия (роли)</v8:content>
 						</v8:item>
 					</Title>
-					<ExtendedTooltip name="ОтображениеРолейРасширеннаяПодсказка" id="394"/>
+					<ExtendedTooltip name="ОтображениеРолейРасширеннаяПодсказка" id="394" />
 					<ChildItems>
 						<Table name="Роли" id="177">
 							<Representation>Tree</Representation>
@@ -1067,6 +1067,8 @@
 									<v8:content>Разрешенные действия (роли)</v8:content>
 								</v8:item>
 							</Title>
+							<CommandSet>
+							</CommandSet>
 							<ContextMenu name="РолиКонтекстноеМеню" id="178">
 								<Autofill>false</Autofill>
 							</ContextMenu>
@@ -1081,19 +1083,19 @@
 											</v8:item>
 										</Title>
 										<Representation>Compact</Representation>
-										<ExtendedTooltip name="РолиГруппаКомандФлажкиРасширеннаяПодсказка" id="428"/>
+										<ExtendedTooltip name="РолиГруппаКомандФлажкиРасширеннаяПодсказка" id="428" />
 										<ChildItems>
 											<Button name="РолиУстановитьФлажки" id="185">
 												<Type>CommandBarButton</Type>
 												<SkipOnInput>false</SkipOnInput>
 												<CommandName>0</CommandName>
-												<ExtendedTooltip name="РолиУстановитьФлажкиExtendedTooltip" id="240"/>
+												<ExtendedTooltip name="РолиУстановитьФлажкиExtendedTooltip" id="240" />
 											</Button>
 											<Button name="РолиСнятьФлажки" id="186">
 												<Type>CommandBarButton</Type>
 												<SkipOnInput>false</SkipOnInput>
 												<CommandName>0</CommandName>
-												<ExtendedTooltip name="РолиСнятьФлажкиExtendedTooltip" id="241"/>
+												<ExtendedTooltip name="РолиСнятьФлажкиExtendedTooltip" id="241" />
 											</Button>
 										</ChildItems>
 									</ButtonGroup>
@@ -1101,13 +1103,13 @@
 										<Type>CommandBarButton</Type>
 										<SkipOnInput>false</SkipOnInput>
 										<CommandName>0</CommandName>
-										<ExtendedTooltip name="РолиПоказатьТолькоВыбранныеРолиExtendedTooltip" id="242"/>
+										<ExtendedTooltip name="РолиПоказатьТолькоВыбранныеРолиExtendedTooltip" id="242" />
 									</Button>
 									<Button name="РолиПоказатьПодсистемыРолей" id="193">
 										<Type>CommandBarButton</Type>
 										<CommandName>0</CommandName>
 										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-										<ExtendedTooltip name="РолиПоказатьПодсистемыРолейExtendedTooltip" id="243"/>
+										<ExtendedTooltip name="РолиПоказатьПодсистемыРолейExtendedTooltip" id="243" />
 									</Button>
 									<ButtonGroup name="РолиСтандартныеКоманды" id="281">
 										<Title>
@@ -1117,7 +1119,7 @@
 											</v8:item>
 										</Title>
 										<CommandSource>Item.Роли</CommandSource>
-										<ExtendedTooltip name="РолиСтандартныеКомандыРасширеннаяПодсказка" id="282"/>
+										<ExtendedTooltip name="РолиСтандартныеКомандыРасширеннаяПодсказка" id="282" />
 									</ButtonGroup>
 									<SearchStringAddition name="РолиСтрокаПоиск" id="429">
 										<AdditionSource>
@@ -1130,35 +1132,35 @@
 												<v8:content>Поиск</v8:content>
 											</v8:item>
 										</Title>
-										<ContextMenu name="РолиСтрокаПоискКонтекстноеМеню" id="430"/>
-										<ExtendedTooltip name="РолиСтрокаПоискРасширеннаяПодсказка" id="431"/>
+										<ContextMenu name="РолиСтрокаПоискКонтекстноеМеню" id="430" />
+										<ExtendedTooltip name="РолиСтрокаПоискРасширеннаяПодсказка" id="431" />
 									</SearchStringAddition>
 								</ChildItems>
 							</AutoCommandBar>
-							<ExtendedTooltip name="РолиExtendedTooltip" id="244"/>
+							<ExtendedTooltip name="РолиExtendedTooltip" id="244" />
 							<SearchStringAddition name="РолиСтрокаПоиска" id="283">
 								<AdditionSource>
 									<Item>Роли</Item>
 									<Type>SearchStringRepresentation</Type>
 								</AdditionSource>
-								<ContextMenu name="РолиСтрокаПоискаКонтекстноеМеню" id="284"/>
-								<ExtendedTooltip name="РолиСтрокаПоискаРасширеннаяПодсказка" id="285"/>
+								<ContextMenu name="РолиСтрокаПоискаКонтекстноеМеню" id="284" />
+								<ExtendedTooltip name="РолиСтрокаПоискаРасширеннаяПодсказка" id="285" />
 							</SearchStringAddition>
 							<ViewStatusAddition name="РолиСостояниеПросмотра" id="286">
 								<AdditionSource>
 									<Item>Роли</Item>
 									<Type>ViewStatusRepresentation</Type>
 								</AdditionSource>
-								<ContextMenu name="РолиСостояниеПросмотраКонтекстноеМеню" id="287"/>
-								<ExtendedTooltip name="РолиСостояниеПросмотраРасширеннаяПодсказка" id="288"/>
+								<ContextMenu name="РолиСостояниеПросмотраКонтекстноеМеню" id="287" />
+								<ExtendedTooltip name="РолиСостояниеПросмотраРасширеннаяПодсказка" id="288" />
 							</ViewStatusAddition>
 							<SearchControlAddition name="РолиУправлениеПоиском" id="289">
 								<AdditionSource>
 									<Item>Роли</Item>
 									<Type>SearchControl</Type>
 								</AdditionSource>
-								<ContextMenu name="РолиУправлениеПоискомКонтекстноеМеню" id="290"/>
-								<ExtendedTooltip name="РолиУправлениеПоискомРасширеннаяПодсказка" id="291"/>
+								<ContextMenu name="РолиУправлениеПоискомКонтекстноеМеню" id="290" />
+								<ExtendedTooltip name="РолиУправлениеПоискомРасширеннаяПодсказка" id="291" />
 							</SearchControlAddition>
 							<ChildItems>
 								<ColumnGroup name="РолиКолонок" id="180">
@@ -1169,20 +1171,20 @@
 										</v8:item>
 									</Title>
 									<Group>InCell</Group>
-									<ExtendedTooltip name="РолиКолонокExtendedTooltip" id="245"/>
+									<ExtendedTooltip name="РолиКолонокExtendedTooltip" id="245" />
 									<ChildItems>
 										<CheckBoxField name="РолиПометка" id="188">
 											<EditMode>Directly</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<CheckBoxType>Auto</CheckBoxType>
-											<ContextMenu name="РолиПометкаКонтекстноеМеню" id="189"/>
-											<ExtendedTooltip name="РолиПометкаExtendedTooltip" id="246"/>
+											<ContextMenu name="РолиПометкаКонтекстноеМеню" id="189" />
+											<ExtendedTooltip name="РолиПометкаExtendedTooltip" id="246" />
 										</CheckBoxField>
 										<InputField name="РолиСиноним" id="190">
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<ContextMenu name="РолиСинонимКонтекстноеМеню" id="191"/>
-											<ExtendedTooltip name="РолиСинонимExtendedTooltip" id="247"/>
+											<ContextMenu name="РолиСинонимКонтекстноеМеню" id="191" />
+											<ExtendedTooltip name="РолиСинонимExtendedTooltip" id="247" />
 										</InputField>
 									</ChildItems>
 								</ColumnGroup>
@@ -1197,7 +1199,7 @@
 							<v8:content>Адреса, телефоны</v8:content>
 						</v8:item>
 					</Title>
-					<ExtendedTooltip name="КонтактнаяИнформацияExtendedTooltip" id="248"/>
+					<ExtendedTooltip name="КонтактнаяИнформацияExtendedTooltip" id="248" />
 				</Page>
 				<Page name="СтраницаДополнительныеРеквизиты" id="292">
 					<Title>
@@ -1206,7 +1208,7 @@
 							<v8:content>Дополнительные реквизиты</v8:content>
 						</v8:item>
 					</Title>
-					<ExtendedTooltip name="СтраницаДополнительныеРеквизитыРасширеннаяПодсказка" id="293"/>
+					<ExtendedTooltip name="СтраницаДополнительныеРеквизитыРасширеннаяПодсказка" id="293" />
 				</Page>
 				<Page name="СтраницаКомментарий" id="279">
 					<Title>
@@ -1215,13 +1217,13 @@
 							<v8:content>Комментарий</v8:content>
 						</v8:item>
 					</Title>
-					<ExtendedTooltip name="СтраницаКомментарийРасширеннаяПодсказка" id="280"/>
+					<ExtendedTooltip name="СтраницаКомментарийРасширеннаяПодсказка" id="280" />
 					<ChildItems>
 						<InputField name="Комментарий" id="258">
 							<TitleLocation>None</TitleLocation>
 							<AutoMaxWidth>false</AutoMaxWidth>
-							<ContextMenu name="КомментарийКонтекстноеМеню" id="259"/>
-							<ExtendedTooltip name="КомментарийExtendedTooltip" id="260"/>
+							<ContextMenu name="КомментарийКонтекстноеМеню" id="259" />
+							<ExtendedTooltip name="КомментарийExtendedTooltip" id="260" />
 						</InputField>
 					</ChildItems>
 				</Page>
@@ -1230,9 +1232,7 @@
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1000001">
-			<Type>
-				<v8:Type>cfg:CatalogObject.Пользователи</v8:Type>
-			</Type>
+			<Type><v8:Type>cfg:CatalogObject.Пользователи</v8:Type></Type>
 			<MainAttribute>true</MainAttribute>
 			<SavedData>true</SavedData>
 		</Attribute>
@@ -1251,7 +1251,7 @@
 					<Representation>Text</Representation>
 					<DefaultButton>true</DefaultButton>
 					<CommandName>0</CommandName>
-					<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="346"/>
+					<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="346" />
 				</Button>
 				<ButtonGroup name="КомандыФормы" id="347">
 					<Title>
@@ -1261,19 +1261,19 @@
 						</v8:item>
 					</Title>
 					<CommandSource>Form</CommandSource>
-					<ExtendedTooltip name="КомандыФормыРасширеннаяПодсказка" id="348"/>
+					<ExtendedTooltip name="КомандыФормыРасширеннаяПодсказка" id="348" />
 				</ButtonGroup>
 				<Button name="ФормаВыбратьФотографию" id="373">
 					<Type>CommandBarButton</Type>
 					<CommandName>0</CommandName>
 					<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-					<ExtendedTooltip name="ФормаВыбратьФотографиюРасширеннаяПодсказка" id="374"/>
+					<ExtendedTooltip name="ФормаВыбратьФотографиюРасширеннаяПодсказка" id="374" />
 				</Button>
 				<Button name="ФормаОчиститьФотографию" id="356">
 					<Type>CommandBarButton</Type>
 					<CommandName>0</CommandName>
 					<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-					<ExtendedTooltip name="ФормаОчиститьФотографиюРасширеннаяПодсказка" id="357"/>
+					<ExtendedTooltip name="ФормаОчиститьФотографиюРасширеннаяПодсказка" id="357" />
 				</Button>
 				<Popup name="ПодменюОтчеты" id="358">
 					<Title>
@@ -1287,7 +1287,7 @@
 						<xr:LoadTransparent>false</xr:LoadTransparent>
 					</Picture>
 					<Representation>PictureAndText</Representation>
-					<ExtendedTooltip name="ПодменюОтчетыРасширеннаяПодсказка" id="359"/>
+					<ExtendedTooltip name="ПодменюОтчетыРасширеннаяПодсказка" id="359" />
 					<ChildItems>
 						<ButtonGroup name="ПодменюОтчетыВажное" id="360">
 							<Title>
@@ -1296,7 +1296,7 @@
 									<v8:content>Подменю отчеты важное</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПодменюОтчетыВажноеРасширеннаяПодсказка" id="361"/>
+							<ExtendedTooltip name="ПодменюОтчетыВажноеРасширеннаяПодсказка" id="361" />
 						</ButtonGroup>
 						<ButtonGroup name="ПодменюОтчетыПерейти" id="362">
 							<Title>
@@ -1311,7 +1311,7 @@
 									<v8:content>Подменю отчеты важное</v8:content>
 								</v8:item>
 							</ToolTip>
-							<ExtendedTooltip name="ПодменюОтчетыПерейтиРасширеннаяПодсказка" id="363"/>
+							<ExtendedTooltip name="ПодменюОтчетыПерейтиРасширеннаяПодсказка" id="363" />
 						</ButtonGroup>
 						<ButtonGroup name="ПодменюОтчетыСмТакже" id="364">
 							<Title>
@@ -1326,14 +1326,14 @@
 									<v8:content>Подменю отчеты важное</v8:content>
 								</v8:item>
 							</ToolTip>
-							<ExtendedTooltip name="ПодменюОтчетыСмТакжеРасширеннаяПодсказка" id="365"/>
+							<ExtendedTooltip name="ПодменюОтчетыСмТакжеРасширеннаяПодсказка" id="365" />
 						</ButtonGroup>
 					</ChildItems>
 				</Popup>
 				<Button name="ФормаСправка" id="349">
 					<Type>CommandBarButton</Type>
 					<CommandName>0</CommandName>
-					<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="350"/>
+					<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="350" />
 				</Button>
 			</ChildItems>
 		</AutoCommandBar>
@@ -1348,7 +1348,7 @@
 				<Behavior>Usual</Behavior>
 				<Representation>None</Representation>
 				<ShowTitle>false</ShowTitle>
-				<ExtendedTooltip name="ГруппаСлужебныйПользовательРасширеннаяПодсказка" id="339"/>
+				<ExtendedTooltip name="ГруппаСлужебныйПользовательРасширеннаяПодсказка" id="339" />
 				<ChildItems>
 					<PictureDecoration name="СлужебныйПользовательКартинка" id="340">
 						<Title formatted="false">
@@ -1362,8 +1362,8 @@
 							<xr:LoadTransparent>false</xr:LoadTransparent>
 						</Picture>
 						<FileDragMode>AsFile</FileDragMode>
-						<ContextMenu name="СлужебныйПользовательКартинкаКонтекстноеМеню" id="341"/>
-						<ExtendedTooltip name="СлужебныйПользовательКартинкаРасширеннаяПодсказка" id="342"/>
+						<ContextMenu name="СлужебныйПользовательКартинкаКонтекстноеМеню" id="341" />
+						<ExtendedTooltip name="СлужебныйПользовательКартинкаРасширеннаяПодсказка" id="342" />
 					</PictureDecoration>
 					<LabelDecoration name="СлужебныйПользовательНадпись" id="335">
 						<AutoMaxWidth>false</AutoMaxWidth>
@@ -1380,8 +1380,8 @@
 скрывается при выборе и подборе, а также в списке пользователей.</v8:content>
 							</v8:item>
 						</ToolTip>
-						<ContextMenu name="СлужебныйПользовательНадписьКонтекстноеМеню" id="336"/>
-						<ExtendedTooltip name="СлужебныйПользовательНадписьРасширеннаяПодсказка" id="337"/>
+						<ContextMenu name="СлужебныйПользовательНадписьКонтекстноеМеню" id="336" />
+						<ExtendedTooltip name="СлужебныйПользовательНадписьРасширеннаяПодсказка" id="337" />
 					</LabelDecoration>
 				</ChildItems>
 			</UsualGroup>
@@ -1395,7 +1395,7 @@
 				<Behavior>Usual</Behavior>
 				<Representation>NormalSeparation</Representation>
 				<ShowTitle>false</ShowTitle>
-				<ExtendedTooltip name="СвойстваОбработкаНесоответствияРасширеннаяПодсказка" id="208"/>
+				<ExtendedTooltip name="СвойстваОбработкаНесоответствияРасширеннаяПодсказка" id="208" />
 				<ChildItems>
 					<PictureDecoration name="СвойстваКартинкаПредупреждения" id="165">
 						<SkipOnInput>false</SkipOnInput>
@@ -1410,8 +1410,8 @@
 							<xr:LoadTransparent>false</xr:LoadTransparent>
 						</Picture>
 						<FileDragMode>AsFile</FileDragMode>
-						<ContextMenu name="СвойстваКартинкаПредупрежденияКонтекстноеМеню" id="166"/>
-						<ExtendedTooltip name="СвойстваКартинкаПредупрежденияРасширеннаяПодсказка" id="209"/>
+						<ContextMenu name="СвойстваКартинкаПредупрежденияКонтекстноеМеню" id="166" />
+						<ExtendedTooltip name="СвойстваКартинкаПредупрежденияРасширеннаяПодсказка" id="209" />
 					</PictureDecoration>
 					<UsualGroup name="СвойстваПояснениеИКоманды" id="167">
 						<Title>
@@ -1424,7 +1424,7 @@
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
-						<ExtendedTooltip name="СвойстваПояснениеИКомандыРасширеннаяПодсказка" id="210"/>
+						<ExtendedTooltip name="СвойстваПояснениеИКомандыРасширеннаяПодсказка" id="210" />
 						<ChildItems>
 							<LabelDecoration name="СвойстваПояснениеНесоответствия" id="168">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -1444,8 +1444,8 @@
 									</v8:item>
 								</ToolTip>
 								<VerticalAlign>Top</VerticalAlign>
-								<ContextMenu name="СвойстваПояснениеНесоответствияКонтекстноеМеню" id="169"/>
-								<ExtendedTooltip name="СвойстваПояснениеНесоответствияРасширеннаяПодсказка" id="211"/>
+								<ContextMenu name="СвойстваПояснениеНесоответствияКонтекстноеМеню" id="169" />
+								<ExtendedTooltip name="СвойстваПояснениеНесоответствияРасширеннаяПодсказка" id="211" />
 							</LabelDecoration>
 							<UsualGroup name="СвойстваКомандыУстраненияРазличий" id="263">
 								<Title>
@@ -1457,13 +1457,13 @@
 								<Behavior>Usual</Behavior>
 								<Representation>None</Representation>
 								<ShowTitle>false</ShowTitle>
-								<ExtendedTooltip name="СвойстваКомандыУстраненияРазличийРасширеннаяПодсказка" id="264"/>
+								<ExtendedTooltip name="СвойстваКомандыУстраненияРазличийРасширеннаяПодсказка" id="264" />
 								<ChildItems>
 									<Button name="ЗаполнитьИзПользователяИБ" id="170">
 										<Type>UsualButton</Type>
 										<SkipOnInput>false</SkipOnInput>
 										<CommandName>0</CommandName>
-										<ExtendedTooltip name="ЗаполнитьИзПользователяИБРасширеннаяПодсказка" id="212"/>
+										<ExtendedTooltip name="ЗаполнитьИзПользователяИБРасширеннаяПодсказка" id="212" />
 									</Button>
 								</ChildItems>
 							</UsualGroup>
@@ -1481,7 +1481,7 @@
 				<Behavior>Usual</Behavior>
 				<Representation>NormalSeparation</Representation>
 				<ShowTitle>false</ShowTitle>
-				<ExtendedTooltip name="СопоставлениеОбработкаНесоответствияРасширеннаяПодсказка" id="213"/>
+				<ExtendedTooltip name="СопоставлениеОбработкаНесоответствияРасширеннаяПодсказка" id="213" />
 				<ChildItems>
 					<PictureDecoration name="СопоставлениеКартинкаПредупреждения" id="172">
 						<SkipOnInput>false</SkipOnInput>
@@ -1496,8 +1496,8 @@
 							<xr:LoadTransparent>false</xr:LoadTransparent>
 						</Picture>
 						<FileDragMode>AsFile</FileDragMode>
-						<ContextMenu name="СопоставлениеКартинкаПредупрежденияКонтекстноеМеню" id="173"/>
-						<ExtendedTooltip name="СопоставлениеКартинкаПредупрежденияРасширеннаяПодсказка" id="214"/>
+						<ContextMenu name="СопоставлениеКартинкаПредупрежденияКонтекстноеМеню" id="173" />
+						<ExtendedTooltip name="СопоставлениеКартинкаПредупрежденияРасширеннаяПодсказка" id="214" />
 					</PictureDecoration>
 					<LabelDecoration name="СопоставлениеПояснениеНесоответствия" id="175">
 						<AutoMaxWidth>false</AutoMaxWidth>
@@ -1511,8 +1511,8 @@
 							</v8:item>
 						</Title>
 						<VerticalAlign>Center</VerticalAlign>
-						<ContextMenu name="СопоставлениеПояснениеНесоответствияКонтекстноеМеню" id="176"/>
-						<ExtendedTooltip name="СопоставлениеПояснениеНесоответствияРасширеннаяПодсказка" id="215"/>
+						<ContextMenu name="СопоставлениеПояснениеНесоответствияКонтекстноеМеню" id="176" />
+						<ExtendedTooltip name="СопоставлениеПояснениеНесоответствияРасширеннаяПодсказка" id="215" />
 					</LabelDecoration>
 				</ChildItems>
 			</UsualGroup>
@@ -1527,7 +1527,7 @@
 				<Behavior>Usual</Behavior>
 				<Representation>None</Representation>
 				<ShowTitle>false</ShowTitle>
-				<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="278"/>
+				<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="278" />
 				<ChildItems>
 					<PictureField name="Фотография" id="353">
 						<TitleLocation>None</TitleLocation>
@@ -1555,16 +1555,16 @@
 								<Button name="ФотографияКонтекстноеМенюВыбратьФотографию" id="371">
 									<Type>CommandBarButton</Type>
 									<CommandName>0</CommandName>
-									<ExtendedTooltip name="ФотографияКонтекстноеМенюВыбратьФотографиюРасширеннаяПодсказка" id="372"/>
+									<ExtendedTooltip name="ФотографияКонтекстноеМенюВыбратьФотографиюРасширеннаяПодсказка" id="372" />
 								</Button>
 								<Button name="ФотографияКонтекстноеМенюОчиститьФотографию" id="369">
 									<Type>CommandBarButton</Type>
 									<CommandName>0</CommandName>
-									<ExtendedTooltip name="ФотографияКонтекстноеМенюОчиститьФотографиюРасширеннаяПодсказка" id="370"/>
+									<ExtendedTooltip name="ФотографияКонтекстноеМенюОчиститьФотографиюРасширеннаяПодсказка" id="370" />
 								</Button>
 							</ChildItems>
 						</ContextMenu>
-						<ExtendedTooltip name="ФотографияРасширеннаяПодсказка" id="355"/>
+						<ExtendedTooltip name="ФотографияРасширеннаяПодсказка" id="355" />
 					</PictureField>
 					<UsualGroup name="ГруппаДанныеШапки" id="351">
 						<Title>
@@ -1577,7 +1577,7 @@
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
-						<ExtendedTooltip name="ГруппаДанныеШапкиРасширеннаяПодсказка" id="352"/>
+						<ExtendedTooltip name="ГруппаДанныеШапкиРасширеннаяПодсказка" id="352" />
 						<ChildItems>
 							<UsualGroup name="ГруппаНаименование" id="329">
 								<Title>
@@ -1589,31 +1589,31 @@
 								<Behavior>Usual</Behavior>
 								<Representation>None</Representation>
 								<ShowTitle>false</ShowTitle>
-								<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="330"/>
+								<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="330" />
 								<ChildItems>
 									<InputField name="Наименование" id="49">
 										<Width>22</Width>
 										<Wrap>false</Wrap>
 										<BorderColor>style:BorderColor</BorderColor>
-										<ContextMenu name="НаименованиеКонтекстноеМеню" id="50"/>
-										<ExtendedTooltip name="НаименованиеExtendedTooltip" id="216"/>
+										<ContextMenu name="НаименованиеКонтекстноеМеню" id="50" />
+										<ExtendedTooltip name="НаименованиеExtendedTooltip" id="216" />
 									</InputField>
 									<CheckBoxField name="Недействителен" id="194">
 										<TitleLocation>Right</TitleLocation>
 										<ToolTipRepresentation>Button</ToolTipRepresentation>
 										<CheckBoxType>Auto</CheckBoxType>
-										<ContextMenu name="НедействителенКонтекстноеМеню" id="195"/>
-										<ExtendedTooltip name="НедействителенExtendedTooltip" id="217"/>
+										<ContextMenu name="НедействителенКонтекстноеМеню" id="195" />
+										<ExtendedTooltip name="НедействителенExtendedTooltip" id="217" />
 									</CheckBoxField>
 								</ChildItems>
 							</UsualGroup>
 							<InputField name="ФизическоеЛицо" id="296">
-								<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="297"/>
-								<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="298"/>
+								<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="297" />
+								<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="298" />
 							</InputField>
 							<InputField name="Подразделение" id="299">
-								<ContextMenu name="ПодразделениеКонтекстноеМеню" id="300"/>
-								<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="301"/>
+								<ContextMenu name="ПодразделениеКонтекстноеМеню" id="300" />
+								<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="301" />
 							</InputField>
 						</ChildItems>
 					</UsualGroup>
@@ -1629,7 +1629,7 @@
 				<Behavior>Usual</Behavior>
 				<Representation>None</Representation>
 				<ShowTitle>false</ShowTitle>
-				<ExtendedTooltip name="ГруппаВходВПрограммуРазрешенРасширеннаяПодсказка" id="266"/>
+				<ExtendedTooltip name="ГруппаВходВПрограммуРазрешенРасширеннаяПодсказка" id="266" />
 				<ChildItems>
 					<CheckBoxField name="ВходВПрограммуРазрешен" id="99">
 						<TitleLocation>Right</TitleLocation>
@@ -1641,8 +1641,8 @@
 							</v8:item>
 						</ToolTip>
 						<CheckBoxType>Auto</CheckBoxType>
-						<ContextMenu name="ВходВПрограммуРазрешенКонтекстноеМеню" id="100"/>
-						<ExtendedTooltip name="ВходВПрограммуРазрешенРасширеннаяПодсказка" id="218"/>
+						<ContextMenu name="ВходВПрограммуРазрешенКонтекстноеМеню" id="100" />
+						<ExtendedTooltip name="ВходВПрограммуРазрешенРасширеннаяПодсказка" id="218" />
 					</CheckBoxField>
 					<UsualGroup name="ГруппаНетПрав" id="411">
 						<Visible>false</Visible>
@@ -1656,7 +1656,7 @@
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
-						<ExtendedTooltip name="ГруппаНетПравРасширеннаяПодсказка" id="412"/>
+						<ExtendedTooltip name="ГруппаНетПравРасширеннаяПодсказка" id="412" />
 						<ChildItems>
 							<PictureDecoration name="НетПравКартинка" id="413">
 								<Title formatted="false">
@@ -1669,8 +1669,8 @@
 									<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
 									<xr:LoadTransparent>false</xr:LoadTransparent>
 								</Picture>
-								<ContextMenu name="НетПравКартинкаКонтекстноеМеню" id="414"/>
-								<ExtendedTooltip name="НетПравКартинкаРасширеннаяПодсказка" id="415"/>
+								<ContextMenu name="НетПравКартинкаКонтекстноеМеню" id="414" />
+								<ExtendedTooltip name="НетПравКартинкаРасширеннаяПодсказка" id="415" />
 							</PictureDecoration>
 							<LabelDecoration name="НетПравНадпись" id="416">
 								<Title formatted="false">
@@ -1685,8 +1685,8 @@
 										<v8:content>Пользователю не назначены права доступа (нет ни одной роли)</v8:content>
 									</v8:item>
 								</ToolTip>
-								<ContextMenu name="НетПравНадписьКонтекстноеМеню" id="417"/>
-								<ExtendedTooltip name="НетПравНадписьРасширеннаяПодсказка" id="418"/>
+								<ContextMenu name="НетПравНадписьКонтекстноеМеню" id="417" />
+								<ExtendedTooltip name="НетПравНадписьРасширеннаяПодсказка" id="418" />
 							</LabelDecoration>
 						</ChildItems>
 					</UsualGroup>
@@ -1702,7 +1702,7 @@
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
-						<ExtendedTooltip name="ГруппаНетПравНаЗапускРасширеннаяПодсказка" id="420"/>
+						<ExtendedTooltip name="ГруппаНетПравНаЗапускРасширеннаяПодсказка" id="420" />
 						<ChildItems>
 							<PictureDecoration name="НетПравНаЗапускКартина" id="421">
 								<Title formatted="false">
@@ -1715,8 +1715,8 @@
 									<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
 									<xr:LoadTransparent>false</xr:LoadTransparent>
 								</Picture>
-								<ContextMenu name="НетПравНаЗапускКартинаКонтекстноеМеню" id="422"/>
-								<ExtendedTooltip name="НетПравНаЗапускКартинаРасширеннаяПодсказка" id="423"/>
+								<ContextMenu name="НетПравНаЗапускКартинаКонтекстноеМеню" id="422" />
+								<ExtendedTooltip name="НетПравНаЗапускКартинаРасширеннаяПодсказка" id="423" />
 							</PictureDecoration>
 							<LabelDecoration name="НетПравНаЗапускНадпись" id="424">
 								<Title formatted="false">
@@ -1732,8 +1732,8 @@
 (например, тонкий клиент, веб-клиент)</v8:content>
 									</v8:item>
 								</ToolTip>
-								<ContextMenu name="НетПравНаЗапускНадписьКонтекстноеМеню" id="425"/>
-								<ExtendedTooltip name="НетПравНаЗапускНадписьРасширеннаяПодсказка" id="426"/>
+								<ContextMenu name="НетПравНаЗапускНадписьКонтекстноеМеню" id="425" />
+								<ExtendedTooltip name="НетПравНаЗапускНадписьРасширеннаяПодсказка" id="426" />
 							</LabelDecoration>
 						</ChildItems>
 					</UsualGroup>
@@ -1749,7 +1749,7 @@
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
-						<ExtendedTooltip name="ГруппаНетПравНаВходРасширеннаяПодсказка" id="441"/>
+						<ExtendedTooltip name="ГруппаНетПравНаВходРасширеннаяПодсказка" id="441" />
 						<ChildItems>
 							<PictureDecoration name="НетПравНаВходКартинка" id="442">
 								<Title formatted="false">
@@ -1762,8 +1762,8 @@
 									<xr:Ref>CommonPicture.Предупреждение</xr:Ref>
 									<xr:LoadTransparent>false</xr:LoadTransparent>
 								</Picture>
-								<ContextMenu name="НетПравНаВходКартинкаКонтекстноеМеню" id="443"/>
-								<ExtendedTooltip name="НетПравНаВходКартинкаРасширеннаяПодсказка" id="444"/>
+								<ContextMenu name="НетПравНаВходКартинкаКонтекстноеМеню" id="443" />
+								<ExtendedTooltip name="НетПравНаВходКартинкаРасширеннаяПодсказка" id="444" />
 							</PictureDecoration>
 							<LabelDecoration name="НетПравНаВходНадпись" id="445">
 								<Title formatted="false">
@@ -1778,8 +1778,8 @@
 										<v8:content>Пользователю не назначены минимальные права для работы в программе</v8:content>
 									</v8:item>
 								</ToolTip>
-								<ContextMenu name="НетПравНаВходНадписьКонтекстноеМеню" id="446"/>
-								<ExtendedTooltip name="НетПравНаВходНадписьРасширеннаяПодсказка" id="447"/>
+								<ContextMenu name="НетПравНаВходНадписьКонтекстноеМеню" id="446" />
+								<ExtendedTooltip name="НетПравНаВходНадписьРасширеннаяПодсказка" id="447" />
 							</LabelDecoration>
 						</ChildItems>
 					</UsualGroup>
@@ -1794,12 +1794,12 @@
 						<Behavior>Usual</Behavior>
 						<Representation>None</Representation>
 						<ShowTitle>false</ShowTitle>
-						<ExtendedTooltip name="ГруппаИзменитьОграничениеРасширеннаяПодсказка" id="332"/>
+						<ExtendedTooltip name="ГруппаИзменитьОграничениеРасширеннаяПодсказка" id="332" />
 						<ChildItems>
 							<Button name="ИзменитьОграничениеНаВходВПрограмму" id="333">
 								<Type>Hyperlink</Type>
 								<CommandName>0</CommandName>
-								<ExtendedTooltip name="ИзменитьОграничениеНаВходВПрограммуРасширеннаяПодсказка" id="334"/>
+								<ExtendedTooltip name="ИзменитьОграничениеНаВходВПрограммуРасширеннаяПодсказка" id="334" />
 							</Button>
 						</ChildItems>
 					</UsualGroup>
@@ -1819,8 +1819,8 @@
 							</v8:item>
 						</ToolTip>
 						<ToolTipRepresentation>Button</ToolTipRepresentation>
-						<ContextMenu name="РекомендуетсяПроверитьНастройкиДляВходаКонтекстноеМеню" id="268"/>
-						<ExtendedTooltip name="РекомендуетсяПроверитьНастройкиДляВходаРасширеннаяПодсказка" id="269"/>
+						<ContextMenu name="РекомендуетсяПроверитьНастройкиДляВходаКонтекстноеМеню" id="268" />
+						<ExtendedTooltip name="РекомендуетсяПроверитьНастройкиДляВходаРасширеннаяПодсказка" id="269" />
 					</LabelDecoration>
 				</ChildItems>
 			</UsualGroup>
@@ -1832,7 +1832,7 @@
 					</v8:item>
 				</Title>
 				<PagesRepresentation>TabsOnTop</PagesRepresentation>
-				<ExtendedTooltip name="СтраницыExtendedTooltip" id="219"/>
+				<ExtendedTooltip name="СтраницыExtendedTooltip" id="219" />
 				<ChildItems>
 					<Page name="Главное" id="65">
 						<Title>
@@ -1841,7 +1841,7 @@
 								<v8:content>Главное</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="ГлавноеРасширеннаяПодсказка" id="220"/>
+						<ExtendedTooltip name="ГлавноеРасширеннаяПодсказка" id="220" />
 						<ChildItems>
 							<UsualGroup name="ИмяЭлектроннаяПочтаТелефон" id="384">
 								<Title>
@@ -1855,7 +1855,7 @@
 								<Representation>None</Representation>
 								<ShowTitle>false</ShowTitle>
 								<ThroughAlign>Use</ThroughAlign>
-								<ExtendedTooltip name="ИмяЭлектроннаяПочтаТелефонРасширеннаяПодсказка" id="385"/>
+								<ExtendedTooltip name="ИмяЭлектроннаяПочтаТелефонРасширеннаяПодсказка" id="385" />
 								<ChildItems>
 									<UsualGroup name="ГруппаИмя" id="409">
 										<Title>
@@ -1867,12 +1867,12 @@
 										<Behavior>Usual</Behavior>
 										<Representation>None</Representation>
 										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="ГруппаИмяРасширеннаяПодсказка" id="410"/>
+										<ExtendedTooltip name="ГруппаИмяРасширеннаяПодсказка" id="410" />
 										<ChildItems>
 											<InputField name="ПользовательИБИмя" id="95">
 												<AutoMarkIncomplete>true</AutoMarkIncomplete>
-												<ContextMenu name="ПользовательИБИмяКонтекстноеМеню" id="96"/>
-												<ExtendedTooltip name="ПользовательИБИмяРасширеннаяПодсказка" id="222"/>
+												<ContextMenu name="ПользовательИБИмяКонтекстноеМеню" id="96" />
+												<ExtendedTooltip name="ПользовательИБИмяРасширеннаяПодсказка" id="222" />
 											</InputField>
 										</ChildItems>
 									</UsualGroup>
@@ -1887,16 +1887,16 @@
 										<Behavior>Usual</Behavior>
 										<Representation>None</Representation>
 										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="402"/>
+										<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="402" />
 										<ChildItems>
 											<InputField name="КонтактнаяИнформацияПолеEmailПользователя" id="395">
-												<ContextMenu name="КонтактнаяИнформацияПолеEmailПользователяКонтекстноеМеню" id="396"/>
-												<ExtendedTooltip name="КонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="397"/>
+												<ContextMenu name="КонтактнаяИнформацияПолеEmailПользователяКонтекстноеМеню" id="396" />
+												<ExtendedTooltip name="КонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="397" />
 											</InputField>
 											<Button name="КомандаКонтактнаяИнформацияПолеEmailПользователя" id="405">
 												<Type>UsualButton</Type>
 												<CommandName>0</CommandName>
-												<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="406"/>
+												<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеEmailПользователяРасширеннаяПодсказка" id="406" />
 											</Button>
 										</ChildItems>
 									</UsualGroup>
@@ -1911,17 +1911,17 @@
 										<Behavior>Usual</Behavior>
 										<Representation>None</Representation>
 										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="404"/>
+										<ExtendedTooltip name="ГруппаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="404" />
 										<ChildItems>
 											<InputField name="КонтактнаяИнформацияПолеТелефонПользователя" id="398">
 												<ChoiceButton>true</ChoiceButton>
-												<ContextMenu name="КонтактнаяИнформацияПолеТелефонПользователяКонтекстноеМеню" id="399"/>
-												<ExtendedTooltip name="КонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="400"/>
+												<ContextMenu name="КонтактнаяИнформацияПолеТелефонПользователяКонтекстноеМеню" id="399" />
+												<ExtendedTooltip name="КонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="400" />
 											</InputField>
 											<Button name="КомандаКонтактнаяИнформацияПолеТелефонПользователя" id="407">
 												<Type>UsualButton</Type>
 												<CommandName>0</CommandName>
-												<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="408"/>
+												<ExtendedTooltip name="КомандаКонтактнаяИнформацияПолеТелефонПользователяРасширеннаяПодсказка" id="408" />
 											</Button>
 										</ChildItems>
 									</UsualGroup>
@@ -1938,7 +1938,7 @@
 								<Behavior>Usual</Behavior>
 								<Representation>None</Representation>
 								<ShowTitle>false</ShowTitle>
-								<ExtendedTooltip name="СвойстваПользователяИБРасширеннаяПодсказка" id="221"/>
+								<ExtendedTooltip name="СвойстваПользователяИБРасширеннаяПодсказка" id="221" />
 								<ChildItems>
 									<UsualGroup name="СвойстваАутентификации" id="389">
 										<Title>
@@ -1950,7 +1950,7 @@
 										<Behavior>Usual</Behavior>
 										<Representation>None</Representation>
 										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="СвойстваАутентификацииРасширеннаяПодсказка" id="390"/>
+										<ExtendedTooltip name="СвойстваАутентификацииРасширеннаяПодсказка" id="390" />
 										<ChildItems>
 											<UsualGroup name="СвойстваАутентификации1СПредприятия" id="10">
 												<Title>
@@ -1963,7 +1963,7 @@
 												<Behavior>Usual</Behavior>
 												<Representation>NormalSeparation</Representation>
 												<ShowTitle>false</ShowTitle>
-												<ExtendedTooltip name="СвойстваАутентификации1СПредприятияExtendedTooltip" id="223"/>
+												<ExtendedTooltip name="СвойстваАутентификации1СПредприятияExtendedTooltip" id="223" />
 												<ChildItems>
 													<CheckBoxField name="ПользовательИБАутентификацияСтандартная" id="19">
 														<TitleLocation>Right</TitleLocation>
@@ -1976,8 +1976,8 @@
 														</ToolTip>
 														<FooterHorizontalAlign>Left</FooterHorizontalAlign>
 														<CheckBoxType>Auto</CheckBoxType>
-														<ContextMenu name="ПользовательИБАутентификацияСтандартнаяКонтекстноеМеню" id="20"/>
-														<ExtendedTooltip name="ПользовательИБАутентификацияСтандартнаяРасширеннаяПодсказка" id="224"/>
+														<ContextMenu name="ПользовательИБАутентификацияСтандартнаяКонтекстноеМеню" id="20" />
+														<ExtendedTooltip name="ПользовательИБАутентификацияСтандартнаяРасширеннаяПодсказка" id="224" />
 													</CheckBoxField>
 													<UsualGroup name="ГруппаОтступ" id="270">
 														<Title>
@@ -1989,11 +1989,11 @@
 														<Behavior>Usual</Behavior>
 														<Representation>None</Representation>
 														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="ГруппаОтступРасширеннаяПодсказка" id="271"/>
+														<ExtendedTooltip name="ГруппаОтступРасширеннаяПодсказка" id="271" />
 														<ChildItems>
 															<LabelDecoration name="Отступ" id="272">
-																<ContextMenu name="ОтступКонтекстноеМеню" id="273"/>
-																<ExtendedTooltip name="ОтступРасширеннаяПодсказка" id="274"/>
+																<ContextMenu name="ОтступКонтекстноеМеню" id="273" />
+																<ExtendedTooltip name="ОтступРасширеннаяПодсказка" id="274" />
 															</LabelDecoration>
 															<UsualGroup name="ПараметрыАутентификации1СПредприятия" id="201">
 																<Title>
@@ -2006,7 +2006,7 @@
 																<Behavior>Usual</Behavior>
 																<Representation>None</Representation>
 																<ShowTitle>false</ShowTitle>
-																<ExtendedTooltip name="ПараметрыАутентификации1СПредприятияРасширеннаяПодсказка" id="225"/>
+																<ExtendedTooltip name="ПараметрыАутентификации1СПредприятияРасширеннаяПодсказка" id="225" />
 																<ChildItems>
 																	<UsualGroup name="ГруппаПароль" id="319">
 																		<Title>
@@ -2018,7 +2018,7 @@
 																		<Behavior>Usual</Behavior>
 																		<Representation>None</Representation>
 																		<ShowTitle>false</ShowTitle>
-																		<ExtendedTooltip name="ГруппаПарольРасширеннаяПодсказка" id="320"/>
+																		<ExtendedTooltip name="ГруппаПарольРасширеннаяПодсказка" id="320" />
 																		<ChildItems>
 																			<LabelDecoration name="НадписьНаличиеПароля" id="321">
 																				<AutoMaxWidth>false</AutoMaxWidth>
@@ -2028,13 +2028,13 @@
 																						<v8:content>Пустой пароль</v8:content>
 																					</v8:item>
 																				</Title>
-																				<ContextMenu name="НадписьНаличиеПароляКонтекстноеМеню" id="322"/>
-																				<ExtendedTooltip name="НадписьНаличиеПароляРасширеннаяПодсказка" id="323"/>
+																				<ContextMenu name="НадписьНаличиеПароляКонтекстноеМеню" id="322" />
+																				<ExtendedTooltip name="НадписьНаличиеПароляРасширеннаяПодсказка" id="323" />
 																			</LabelDecoration>
 																			<Button name="СменитьПароль" id="324">
 																				<Type>UsualButton</Type>
 																				<CommandName>0</CommandName>
-																				<ExtendedTooltip name="СменитьПарольРасширеннаяПодсказка" id="325"/>
+																				<ExtendedTooltip name="СменитьПарольРасширеннаяПодсказка" id="325" />
 																			</Button>
 																		</ChildItems>
 																	</UsualGroup>
@@ -2042,9 +2042,9 @@
 																		<TitleLocation>Right</TitleLocation>
 																		<ToolTipRepresentation>Button</ToolTipRepresentation>
 																		<CheckBoxType>Auto</CheckBoxType>
-																		<ContextMenu name="ПотребоватьСменуПароляПриВходеКонтекстноеМеню" id="317"/>
+																		<ContextMenu name="ПотребоватьСменуПароляПриВходеКонтекстноеМеню" id="317" />
 																		<ExtendedTooltip name="ПотребоватьСменуПароляПриВходеРасширеннаяПодсказка" id="318">
-																			<Title formatted="true"/>
+																			<Title formatted="true" />
 																		</ExtendedTooltip>
 																	</CheckBoxField>
 																	<CheckBoxField name="ПользовательИБЗапрещеноИзменятьПароль" id="51">
@@ -2058,14 +2058,14 @@
 																			</v8:item>
 																		</ToolTip>
 																		<CheckBoxType>Auto</CheckBoxType>
-																		<ContextMenu name="ПользовательИБЗапрещеноИзменятьПарольКонтекстноеМеню" id="52"/>
-																		<ExtendedTooltip name="ПользовательИБЗапрещеноИзменятьПарольРасширеннаяПодсказка" id="229"/>
+																		<ContextMenu name="ПользовательИБЗапрещеноИзменятьПарольКонтекстноеМеню" id="52" />
+																		<ExtendedTooltip name="ПользовательИБЗапрещеноИзменятьПарольРасширеннаяПодсказка" id="229" />
 																	</CheckBoxField>
 																	<CheckBoxField name="ПользовательИБЗапрещеноВосстанавливатьПароль" id="366">
 																		<TitleLocation>Right</TitleLocation>
 																		<CheckBoxType>Auto</CheckBoxType>
-																		<ContextMenu name="ПользовательИБЗапрещеноВосстанавливатьПарольКонтекстноеМеню" id="367"/>
-																		<ExtendedTooltip name="ПользовательИБЗапрещеноВосстанавливатьПарольРасширеннаяПодсказка" id="368"/>
+																		<ContextMenu name="ПользовательИБЗапрещеноВосстанавливатьПарольКонтекстноеМеню" id="367" />
+																		<ExtendedTooltip name="ПользовательИБЗапрещеноВосстанавливатьПарольРасширеннаяПодсказка" id="368" />
 																	</CheckBoxField>
 																	<UsualGroup name="КонтактнаяИнформацияБК" id="448">
 																		<Title>
@@ -2079,11 +2079,11 @@
 																		<ControlRepresentation>Picture</ControlRepresentation>
 																		<Representation>None</Representation>
 																		<ShowTitle>false</ShowTitle>
-																		<ExtendedTooltip name="КонтактнаяИнформацияБКРасширеннаяПодсказка" id="449"/>
+																		<ExtendedTooltip name="КонтактнаяИнформацияБКРасширеннаяПодсказка" id="449" />
 																		<ChildItems>
 																			<LabelDecoration name="Отступ1" id="450">
-																				<ContextMenu name="Отступ1КонтекстноеМеню" id="451"/>
-																				<ExtendedTooltip name="Отступ1РасширеннаяПодсказка" id="452"/>
+																				<ContextMenu name="Отступ1КонтекстноеМеню" id="451" />
+																				<ExtendedTooltip name="Отступ1РасширеннаяПодсказка" id="452" />
 																			</LabelDecoration>
 																			<LabelField name="ПользовательИБАдресЭлектроннойПочтыБК" id="453">
 																				<ToolTip>
@@ -2095,8 +2095,8 @@
 																					</v8:item>
 																				</ToolTip>
 																				<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																				<ContextMenu name="ПользовательИБАдресЭлектроннойПочтыБККонтекстноеМеню" id="454"/>
-																				<ExtendedTooltip name="ПользовательИБАдресЭлектроннойПочтыБКРасширеннаяПодсказка" id="455"/>
+																				<ContextMenu name="ПользовательИБАдресЭлектроннойПочтыБККонтекстноеМеню" id="454" />
+																				<ExtendedTooltip name="ПользовательИБАдресЭлектроннойПочтыБКРасширеннаяПодсказка" id="455" />
 																			</LabelField>
 																		</ChildItems>
 																	</UsualGroup>
@@ -2104,8 +2104,8 @@
 																		<TitleLocation>Right</TitleLocation>
 																		<FooterHorizontalAlign>Left</FooterHorizontalAlign>
 																		<CheckBoxType>Auto</CheckBoxType>
-																		<ContextMenu name="ПользовательИБПоказыватьВСпискеВыбораКонтекстноеМеню" id="26"/>
-																		<ExtendedTooltip name="ПользовательИБПоказыватьВСпискеВыбораРасширеннаяПодсказка" id="228"/>
+																		<ContextMenu name="ПользовательИБПоказыватьВСпискеВыбораКонтекстноеМеню" id="26" />
+																		<ExtendedTooltip name="ПользовательИБПоказыватьВСпискеВыбораРасширеннаяПодсказка" id="228" />
 																	</CheckBoxField>
 																</ChildItems>
 															</UsualGroup>
@@ -2124,7 +2124,7 @@
 												<Behavior>Usual</Behavior>
 												<Representation>None</Representation>
 												<ShowTitle>false</ShowTitle>
-												<ExtendedTooltip name="СвойстваАутентификацииДополнительныеРасширеннаяПодсказка" id="276"/>
+												<ExtendedTooltip name="СвойстваАутентификацииДополнительныеРасширеннаяПодсказка" id="276" />
 												<ChildItems>
 													<CheckBoxField name="ПользовательИБАутентификацияOpenID" id="205">
 														<TitleLocation>Right</TitleLocation>
@@ -2137,13 +2137,13 @@
 															</v8:item>
 														</ToolTip>
 														<CheckBoxType>Auto</CheckBoxType>
-														<ContextMenu name="ПользовательИБАутентификацияOpenIDКонтекстноеМеню" id="206"/>
-														<ExtendedTooltip name="ПользовательИБАутентификацияOpenIDРасширеннаяПодсказка" id="230"/>
+														<ContextMenu name="ПользовательИБАутентификацияOpenIDКонтекстноеМеню" id="206" />
+														<ExtendedTooltip name="ПользовательИБАутентификацияOpenIDРасширеннаяПодсказка" id="230" />
 													</CheckBoxField>
 													<CheckBoxField name="ПользовательИБАутентификацияOpenIDConnect" id="375">
 														<TitleLocation>Right</TitleLocation>
 														<CheckBoxType>Auto</CheckBoxType>
-														<ContextMenu name="ПользовательИБАутентификацияOpenIDConnectКонтекстноеМеню" id="376"/>
+														<ContextMenu name="ПользовательИБАутентификацияOpenIDConnectКонтекстноеМеню" id="376" />
 														<ExtendedTooltip name="ПользовательИБАутентификацияOpenIDConnectРасширеннаяПодсказка" id="377">
 															<Title formatted="false">
 																<v8:item>
@@ -2158,7 +2158,7 @@
 													<CheckBoxField name="ПользовательИБАутентификацияТокеномДоступа" id="378">
 														<TitleLocation>Right</TitleLocation>
 														<CheckBoxType>Auto</CheckBoxType>
-														<ContextMenu name="ПользовательИБАутентификацияТокеномДоступаКонтекстноеМеню" id="379"/>
+														<ContextMenu name="ПользовательИБАутентификацияТокеномДоступаКонтекстноеМеню" id="379" />
 														<ExtendedTooltip name="ПользовательИБАутентификацияТокеномДоступаРасширеннаяПодсказка" id="380">
 															<Title formatted="false">
 																<v8:item>
@@ -2182,7 +2182,7 @@
 														<Behavior>Usual</Behavior>
 														<Representation>None</Representation>
 														<ShowTitle>false</ShowTitle>
-														<ExtendedTooltip name="СвойстваАутентификацииОСExtendedTooltip" id="231"/>
+														<ExtendedTooltip name="СвойстваАутентификацииОСExtendedTooltip" id="231" />
 														<ChildItems>
 															<CheckBoxField name="ПользовательИБАутентификацияОС" id="27">
 																<TitleLocation>Right</TitleLocation>
@@ -2196,8 +2196,8 @@
 																</ToolTip>
 																<FooterHorizontalAlign>Left</FooterHorizontalAlign>
 																<CheckBoxType>Auto</CheckBoxType>
-																<ContextMenu name="ПользовательИБАутентификацияОСКонтекстноеМеню" id="28"/>
-																<ExtendedTooltip name="ПользовательИБАутентификацияОСРасширеннаяПодсказка" id="232"/>
+																<ContextMenu name="ПользовательИБАутентификацияОСКонтекстноеМеню" id="28" />
+																<ExtendedTooltip name="ПользовательИБАутентификацияОСРасширеннаяПодсказка" id="232" />
 															</CheckBoxField>
 															<UsualGroup name="СвойстваПараметрыАутентификацииОС" id="202">
 																<Title>
@@ -2209,12 +2209,12 @@
 																<Behavior>Usual</Behavior>
 																<Representation>None</Representation>
 																<ShowTitle>false</ShowTitle>
-																<ExtendedTooltip name="СвойстваПараметрыАутентификацииОСExtendedTooltip" id="233"/>
+																<ExtendedTooltip name="СвойстваПараметрыАутентификацииОСExtendedTooltip" id="233" />
 																<ChildItems>
 																	<LabelDecoration name="ДекорацияОтступ" id="203">
 																		<AutoMaxWidth>false</AutoMaxWidth>
-																		<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="204"/>
-																		<ExtendedTooltip name="ДекорацияОтступExtendedTooltip" id="234"/>
+																		<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="204" />
+																		<ExtendedTooltip name="ДекорацияОтступExtendedTooltip" id="234" />
 																	</LabelDecoration>
 																	<InputField name="ПользовательИБПользовательОС" id="29">
 																		<TitleLocation>Left</TitleLocation>
@@ -2228,8 +2228,8 @@
 																		<Wrap>false</Wrap>
 																		<ChoiceButton>true</ChoiceButton>
 																		<BorderColor>style:BorderColor</BorderColor>
-																		<ContextMenu name="ПользовательИБПользовательОСКонтекстноеМеню" id="30"/>
-																		<ExtendedTooltip name="ПользовательИБПользовательОСРасширеннаяПодсказка" id="235"/>
+																		<ContextMenu name="ПользовательИБПользовательОСКонтекстноеМеню" id="30" />
+																		<ExtendedTooltip name="ПользовательИБПользовательОСРасширеннаяПодсказка" id="235" />
 																	</InputField>
 																</ChildItems>
 															</UsualGroup>
@@ -2251,7 +2251,7 @@
 										<Representation>NormalSeparation</Representation>
 										<ChildItemsWidth>Equal</ChildItemsWidth>
 										<ShowTitle>false</ShowTitle>
-										<ExtendedTooltip name="СвойстваДополнительныеExtendedTooltip" id="236"/>
+										<ExtendedTooltip name="СвойстваДополнительныеExtendedTooltip" id="236" />
 										<ChildItems>
 											<InputField name="ПользовательИБЯзык" id="196">
 												<FooterHorizontalAlign>Left</FooterHorizontalAlign>
@@ -2259,13 +2259,13 @@
 												<ClearButton>true</ClearButton>
 												<ListChoiceMode>true</ListChoiceMode>
 												<BorderColor>style:BorderColor</BorderColor>
-												<ContextMenu name="ПользовательИБЯзыкКонтекстноеМеню" id="197"/>
-												<ExtendedTooltip name="ПользовательИБЯзыкРасширеннаяПодсказка" id="237"/>
+												<ContextMenu name="ПользовательИБЯзыкКонтекстноеМеню" id="197" />
+												<ExtendedTooltip name="ПользовательИБЯзыкРасширеннаяПодсказка" id="237" />
 											</InputField>
 											<InputField name="ПользовательИБРежимЗапуска" id="198">
 												<ListChoiceMode>true</ListChoiceMode>
-												<ContextMenu name="ПользовательИБРежимЗапускаКонтекстноеМеню" id="199"/>
-												<ExtendedTooltip name="ПользовательИБРежимЗапускаРасширеннаяПодсказка" id="238"/>
+												<ContextMenu name="ПользовательИБРежимЗапускаКонтекстноеМеню" id="199" />
+												<ExtendedTooltip name="ПользовательИБРежимЗапускаРасширеннаяПодсказка" id="238" />
 											</InputField>
 										</ChildItems>
 									</UsualGroup>
@@ -2280,7 +2280,7 @@
 								<v8:content>Разрешенные действия (роли)</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="ОтображениеРолейРасширеннаяПодсказка" id="394"/>
+						<ExtendedTooltip name="ОтображениеРолейРасширеннаяПодсказка" id="394" />
 						<ChildItems>
 							<Table name="Роли" id="177">
 								<Representation>Tree</Representation>
@@ -2305,6 +2305,8 @@
 										<v8:content>Разрешенные действия (роли)</v8:content>
 									</v8:item>
 								</Title>
+								<CommandSet>
+								</CommandSet>
 								<ContextMenu name="РолиКонтекстноеМеню" id="178">
 									<Autofill>false</Autofill>
 								</ContextMenu>
@@ -2319,19 +2321,19 @@
 												</v8:item>
 											</Title>
 											<Representation>Compact</Representation>
-											<ExtendedTooltip name="РолиГруппаКомандФлажкиРасширеннаяПодсказка" id="428"/>
+											<ExtendedTooltip name="РолиГруппаКомандФлажкиРасширеннаяПодсказка" id="428" />
 											<ChildItems>
 												<Button name="РолиУстановитьФлажки" id="185">
 													<Type>CommandBarButton</Type>
 													<SkipOnInput>false</SkipOnInput>
 													<CommandName>0</CommandName>
-													<ExtendedTooltip name="РолиУстановитьФлажкиExtendedTooltip" id="240"/>
+													<ExtendedTooltip name="РолиУстановитьФлажкиExtendedTooltip" id="240" />
 												</Button>
 												<Button name="РолиСнятьФлажки" id="186">
 													<Type>CommandBarButton</Type>
 													<SkipOnInput>false</SkipOnInput>
 													<CommandName>0</CommandName>
-													<ExtendedTooltip name="РолиСнятьФлажкиExtendedTooltip" id="241"/>
+													<ExtendedTooltip name="РолиСнятьФлажкиExtendedTooltip" id="241" />
 												</Button>
 											</ChildItems>
 										</ButtonGroup>
@@ -2339,13 +2341,13 @@
 											<Type>CommandBarButton</Type>
 											<SkipOnInput>false</SkipOnInput>
 											<CommandName>0</CommandName>
-											<ExtendedTooltip name="РолиПоказатьТолькоВыбранныеРолиExtendedTooltip" id="242"/>
+											<ExtendedTooltip name="РолиПоказатьТолькоВыбранныеРолиExtendedTooltip" id="242" />
 										</Button>
 										<Button name="РолиПоказатьПодсистемыРолей" id="193">
 											<Type>CommandBarButton</Type>
 											<CommandName>0</CommandName>
 											<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
-											<ExtendedTooltip name="РолиПоказатьПодсистемыРолейExtendedTooltip" id="243"/>
+											<ExtendedTooltip name="РолиПоказатьПодсистемыРолейExtendedTooltip" id="243" />
 										</Button>
 										<ButtonGroup name="РолиСтандартныеКоманды" id="281">
 											<Title>
@@ -2355,7 +2357,7 @@
 												</v8:item>
 											</Title>
 											<CommandSource>Item.Роли</CommandSource>
-											<ExtendedTooltip name="РолиСтандартныеКомандыРасширеннаяПодсказка" id="282"/>
+											<ExtendedTooltip name="РолиСтандартныеКомандыРасширеннаяПодсказка" id="282" />
 										</ButtonGroup>
 										<SearchStringAddition name="РолиСтрокаПоиск" id="429">
 											<AdditionSource>
@@ -2368,35 +2370,35 @@
 													<v8:content>Поиск</v8:content>
 												</v8:item>
 											</Title>
-											<ContextMenu name="РолиСтрокаПоискКонтекстноеМеню" id="430"/>
-											<ExtendedTooltip name="РолиСтрокаПоискРасширеннаяПодсказка" id="431"/>
+											<ContextMenu name="РолиСтрокаПоискКонтекстноеМеню" id="430" />
+											<ExtendedTooltip name="РолиСтрокаПоискРасширеннаяПодсказка" id="431" />
 										</SearchStringAddition>
 									</ChildItems>
 								</AutoCommandBar>
-								<ExtendedTooltip name="РолиExtendedTooltip" id="244"/>
+								<ExtendedTooltip name="РолиExtendedTooltip" id="244" />
 								<SearchStringAddition name="РолиСтрокаПоиска" id="283">
 									<AdditionSource>
 										<Item>Роли</Item>
 										<Type>SearchStringRepresentation</Type>
 									</AdditionSource>
-									<ContextMenu name="РолиСтрокаПоискаКонтекстноеМеню" id="284"/>
-									<ExtendedTooltip name="РолиСтрокаПоискаРасширеннаяПодсказка" id="285"/>
+									<ContextMenu name="РолиСтрокаПоискаКонтекстноеМеню" id="284" />
+									<ExtendedTooltip name="РолиСтрокаПоискаРасширеннаяПодсказка" id="285" />
 								</SearchStringAddition>
 								<ViewStatusAddition name="РолиСостояниеПросмотра" id="286">
 									<AdditionSource>
 										<Item>Роли</Item>
 										<Type>ViewStatusRepresentation</Type>
 									</AdditionSource>
-									<ContextMenu name="РолиСостояниеПросмотраКонтекстноеМеню" id="287"/>
-									<ExtendedTooltip name="РолиСостояниеПросмотраРасширеннаяПодсказка" id="288"/>
+									<ContextMenu name="РолиСостояниеПросмотраКонтекстноеМеню" id="287" />
+									<ExtendedTooltip name="РолиСостояниеПросмотраРасширеннаяПодсказка" id="288" />
 								</ViewStatusAddition>
 								<SearchControlAddition name="РолиУправлениеПоиском" id="289">
 									<AdditionSource>
 										<Item>Роли</Item>
 										<Type>SearchControl</Type>
 									</AdditionSource>
-									<ContextMenu name="РолиУправлениеПоискомКонтекстноеМеню" id="290"/>
-									<ExtendedTooltip name="РолиУправлениеПоискомРасширеннаяПодсказка" id="291"/>
+									<ContextMenu name="РолиУправлениеПоискомКонтекстноеМеню" id="290" />
+									<ExtendedTooltip name="РолиУправлениеПоискомРасширеннаяПодсказка" id="291" />
 								</SearchControlAddition>
 								<ChildItems>
 									<ColumnGroup name="РолиКолонок" id="180">
@@ -2407,20 +2409,20 @@
 											</v8:item>
 										</Title>
 										<Group>InCell</Group>
-										<ExtendedTooltip name="РолиКолонокExtendedTooltip" id="245"/>
+										<ExtendedTooltip name="РолиКолонокExtendedTooltip" id="245" />
 										<ChildItems>
 											<CheckBoxField name="РолиПометка" id="188">
 												<EditMode>Directly</EditMode>
 												<ShowInHeader>false</ShowInHeader>
 												<CheckBoxType>Auto</CheckBoxType>
-												<ContextMenu name="РолиПометкаКонтекстноеМеню" id="189"/>
-												<ExtendedTooltip name="РолиПометкаExtendedTooltip" id="246"/>
+												<ContextMenu name="РолиПометкаКонтекстноеМеню" id="189" />
+												<ExtendedTooltip name="РолиПометкаExtendedTooltip" id="246" />
 											</CheckBoxField>
 											<InputField name="РолиСиноним" id="190">
 												<ReadOnly>true</ReadOnly>
 												<EditMode>EnterOnInput</EditMode>
-												<ContextMenu name="РолиСинонимКонтекстноеМеню" id="191"/>
-												<ExtendedTooltip name="РолиСинонимExtendedTooltip" id="247"/>
+												<ContextMenu name="РолиСинонимКонтекстноеМеню" id="191" />
+												<ExtendedTooltip name="РолиСинонимExtendedTooltip" id="247" />
 											</InputField>
 										</ChildItems>
 									</ColumnGroup>
@@ -2435,7 +2437,7 @@
 								<v8:content>Адреса, телефоны</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="КонтактнаяИнформацияExtendedTooltip" id="248"/>
+						<ExtendedTooltip name="КонтактнаяИнформацияExtendedTooltip" id="248" />
 					</Page>
 					<Page name="СтраницаДополнительныеРеквизиты" id="292">
 						<Title>
@@ -2444,7 +2446,7 @@
 								<v8:content>Дополнительные реквизиты</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="СтраницаДополнительныеРеквизитыРасширеннаяПодсказка" id="293"/>
+						<ExtendedTooltip name="СтраницаДополнительныеРеквизитыРасширеннаяПодсказка" id="293" />
 					</Page>
 					<Page name="СтраницаКомментарий" id="279">
 						<Title>
@@ -2453,13 +2455,13 @@
 								<v8:content>Комментарий</v8:content>
 							</v8:item>
 						</Title>
-						<ExtendedTooltip name="СтраницаКомментарийРасширеннаяПодсказка" id="280"/>
+						<ExtendedTooltip name="СтраницаКомментарийРасширеннаяПодсказка" id="280" />
 						<ChildItems>
 							<InputField name="Комментарий" id="258">
 								<TitleLocation>None</TitleLocation>
 								<AutoMaxWidth>false</AutoMaxWidth>
-								<ContextMenu name="КомментарийКонтекстноеМеню" id="259"/>
-								<ExtendedTooltip name="КомментарийExtendedTooltip" id="260"/>
+								<ContextMenu name="КомментарийКонтекстноеМеню" id="259" />
+								<ExtendedTooltip name="КомментарийExtendedTooltip" id="260" />
 							</InputField>
 						</ChildItems>
 					</Page>
@@ -2468,9 +2470,7 @@
 		</ChildItems>
 		<Attributes>
 			<Attribute name="Объект" id="1000001">
-				<Type>
-					<v8:Type>cfg:CatalogObject.Пользователи</v8:Type>
-				</Type>
+				<Type><v8:Type>cfg:CatalogObject.Пользователи</v8:Type></Type>
 				<MainAttribute>true</MainAttribute>
 				<SavedData>true</SavedData>
 			</Attribute>

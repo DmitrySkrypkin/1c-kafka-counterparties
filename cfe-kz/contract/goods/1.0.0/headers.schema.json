@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "goods-exchange/1.0.0/headers.schema.json",
+  "title": "Заголовки receipt/shipment/transfer .created и .updated",
+  "description": "Документ маршрутизируется по organization-id; без заголовка оба контура отвечают REQUIRED_HEADER_MISSING. timestamp-ms принимается в секундах (10 цифр) и в миллисекундах (13 цифр).",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "sender",
+    "correlation-id",
+    "timestamp-ms",
+    "id",
+    "type",
+    "version",
+    "organization-id"
+  ],
+  "properties": {
+    "sender": {
+      "type": "string",
+      "minLength": 1
+    },
+    "correlation-id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+    },
+    "timestamp-ms": {
+      "type": "string",
+      "pattern": "^([0-9]{10}|[0-9]{13})$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "receipt.created",
+        "receipt.updated",
+        "shipment.created",
+        "shipment.updated",
+        "transfer.created",
+        "transfer.updated"
+      ],
+      "description": "Тип — {entity}.{event}, где entity — receipt|shipment|transfer, event — created|updated. Написание с подчёркиванием не принимается."
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+    },
+    "organization-id": {
+      "type": "string",
+      "pattern": "^[0-9]+$"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Живое сообщение products (offset 8179, 2026-12-04): unit строкой с кодом UN/ECE, trace-id заменён.",
+  "headers": {
+    "sender": "corp",
+    "trace-id": "00000000000000000000000000000000",
+    "correlation-id": "cfc7002b-7f90-4456-a7f9-b0a412bff88c",
+    "timestamp-ms": "1796405046190",
+    "id": "cfc7002b-7f90-4456-a7f9-b0a412bff88c",
+    "type": "product.updated",
+    "version": "1.0.0"
+  },
+  "value": {
+    "id": 116616,
+    "uid": "db733591-f002-11f1-9f79-000c29226f4b",
+    "name": "Реле давления Baltur DL 8K-1 30Z",
+    "article": "0005040112",
+    "weight": 0.12,
+    "unit": "PCE",
+    "country": {
+      "id": 20,
+      "oksm": "276"
+    },
+    "is_service": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": "Строка реализации без uid товара.",
+  "headers": {
+    "sender": "corp",
+    "correlation-id": "521aa071-9f0a-4eb3-9bed-32898b006710",
+    "timestamp-ms": "1795682714194",
+    "organization-id": "5",
+    "id": "521aa071-9f0a-4eb3-9bed-32898b006710",
+    "type": "shipment.updated",
+    "version": "1.0.0"
+  },
+  "value": {
+    "id": 327051,
+    "uid": "2d549890-e971-11f1-9f78-000c29226f4b",
+    "number": "KZKU-000799",
+    "released_at": "2026-11-26 11:12:40",
+    "sum": "2440.0000",
+    "is_marked_delete": false,
+    "storehouse": {
+      "id": 239,
+      "uid": null
+    },
+    "organization": {
+      "id": 5,
+      "uid": "3202c9f1-be08-11ec-ab7c-005056afcb0f",
+      "name": "ТОО «АНКАС»"
+    },
+    "currency": {
+      "rcc": 398
+    },
+    "products": [
+      {
+        "quantity": 2,
+        "price": "1000",
+        "sum": "2000.00000",
+        "sum_vat": "360.66000",
+        "vat_percent": "22"
+      },
+      {
+        "id": 16470,
+        "uid": "4a08dbce-c160-11ec-ab7c-005056afcb0f",
+        "quantity": 1,
+        "price": "440",
+        "sum": "440.00000",
+        "sum_vat": "79.34000",
+        "vat_percent": "22"
+      }
+    ]
+  },
+  "expectedErrors": [
+    {
+      "code": "REQUIRED_FIELD_MISSING",
+      "path": "products[0].uid"
+    }
+  ]
+}

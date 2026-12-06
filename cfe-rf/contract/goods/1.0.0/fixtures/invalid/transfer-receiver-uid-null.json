@@ -1,0 +1,47 @@
+{
+  "source": "Перемещение с receiver.uid = null.",
+  "headers": {
+    "sender": "corp",
+    "correlation-id": "a55f1c2e-7c9e-433e-91c4-496bde24ad48",
+    "timestamp-ms": "1796017607031",
+    "organization-id": "1",
+    "id": "a55f1c2e-7c9e-433e-91c4-496bde24ad48",
+    "type": "transfer.updated",
+    "version": "1.0.0"
+  },
+  "value": {
+    "id": 327523,
+    "uid": "7e0b28a9-ea4f-11f1-9f78-000c29226f4b",
+    "status": "created",
+    "comment": "15 (327523)",
+    "released_at": "2026-11-27 13:43:28",
+    "is_marked_delete": false,
+    "organization": {
+      "id": 1,
+      "uid": "a4820bb1-4def-11e4-8215-0050569c4221",
+      "name": "ООО АНКАС"
+    },
+    "provider": {
+      "id": 4,
+      "uid": "46af797d-2493-11ef-abb0-005056a2601e"
+    },
+    "receiver": {
+      "id": 3,
+      "uid": null
+    },
+    "products": [
+      {
+        "id": 96510,
+        "uid": "23b85ef6-10dd-11ee-ab9b-005056afcb0f",
+        "quantity": 9,
+        "unit": "PCE"
+      }
+    ]
+  },
+  "expectedErrors": [
+    {
+      "code": "REQUIRED_FIELD_MISSING",
+      "path": "receiver.uid"
+    }
+  ]
+}

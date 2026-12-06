@@ -1,0 +1,64 @@
+{
+  "source": "Реализация КЗ по счёту, покупателя в теле нет (invoice.uid). Сверено с shipments 04.12.2026.",
+  "headers": {
+    "sender": "corp",
+    "correlation-id": "521aa071-9f0a-4eb3-9bed-32898b006710",
+    "timestamp-ms": "1795682714194",
+    "organization-id": "5",
+    "id": "521aa071-9f0a-4eb3-9bed-32898b006710",
+    "type": "shipment.updated",
+    "version": "1.0.0"
+  },
+  "value": {
+    "id": 327051,
+    "uid": "2d549890-e971-11f1-9f78-000c29226f4b",
+    "number": "KZKU-000799",
+    "released_at": "2026-11-26 11:12:40",
+    "sum": "10290000.0000",
+    "is_marked_delete": false,
+    "invoice": {
+      "uid": "d626b1f7-dc26-11f1-9f75-000c29226f4b"
+    },
+    "storehouse": {
+      "id": 239,
+      "uid": null
+    },
+    "responsible": {
+      "id": 61,
+      "uid": "839faae7-856b-11ef-9f2c-000c29226f4b",
+      "fio": "Сластихин Антон Дмитриевич"
+    },
+    "organization": {
+      "id": 5,
+      "uid": "3202c9f1-be08-11ec-ab7c-005056afcb0f",
+      "name": "ТОО «АНКАС»"
+    },
+    "powers_of_attorney": {
+      "number": "1804",
+      "date": "2026-11-24",
+      "fio": "Водителю-экспедитору"
+    },
+    "products": [
+      {
+        "id": 16582,
+        "uid": "5003434c-c160-11ec-ab7c-005056afcb0f",
+        "quantity": 10,
+        "unit": "PCE",
+        "price": "556000",
+        "sum": "5560000.00000",
+        "sum_vat": "766896.55000",
+        "vat_percent": "16"
+      },
+      {
+        "id": 16470,
+        "uid": "4a08dbce-c160-11ec-ab7c-005056afcb0f",
+        "quantity": 10,
+        "unit": "PCE",
+        "price": "473000",
+        "sum": "4730000.00000",
+        "sum_vat": "652413.79000",
+        "vat_percent": "16"
+      }
+    ]
+  }
+}
