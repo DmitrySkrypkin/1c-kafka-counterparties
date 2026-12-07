@@ -40,6 +40,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Enum.KFK_СостоянияВходящего</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonModule.KFK_ОчередьРазделовСервер</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.KFK_МаршрутизацияОрганизаций</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.KFK_ПодразделенияСкладов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
